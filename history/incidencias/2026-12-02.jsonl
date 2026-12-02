@@ -229,3 +229,28 @@
 {"t":"2026-12-02T01:04:55Z","ev":"close","id":"30608522"}
 {"t":"2026-12-02T01:04:55Z","ev":"close","id":"30608572"}
 {"t":"2026-12-02T01:04:55Z","ev":"close","id":"30608582"}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608625","sit":"26155519","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-02T02:04:15.000+01:00","start":"2026-12-02T02:01:00.000+01:00","road":"A-7","dir":"positive","pk":[298.378],"a":[39.699833,-0.269734],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Sagunt/Sagunto","province":"València/Valencia"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608633","sit":"26155527","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:06:33.000+01:00","start":"2026-12-02T02:06:33.000+01:00","road":"CA-5203","dir":"positive","pk":[1.87],"a":[36.247345,-5.962393],"geo":{"autonomousCommunity":"Andalucía","municipality":"Vejer de la Frontera","province":"Cádiz"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608634","sit":"26155528","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:06:49.000+01:00","start":"2026-12-02T02:06:49.000+01:00","road":"N-332","dir":"positive","pk":[24.186],"a":[37.7364,-0.85372],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Los Alcázares","province":"Murcia"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608640","sit":"26155534","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:07:30.000+01:00","start":"2026-12-02T02:07:30.000+01:00","road":"VS-A-3-C","dir":"positive","pk":[4.621],"a":[40.40456,-3.65483],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608641","sit":"26155535","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-02T02:07:37.000+01:00","start":"2026-12-02T02:07:37.000+01:00","road":"A-5","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[250.0,270.0],"a":[39.480858,-5.851326],"b":[39.318394,-5.856558],"geo":{"autonomousCommunity":"Extremadura","municipality":"Puerto de Santa Cruz","province":"Cáceres"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608642","sit":"26155536","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:07:55.000+01:00","start":"2026-12-02T02:07:55.000+01:00","road":"A-42","dir":"negative","pk":[26.312],"a":[40.20099,-3.78906],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Torrejón de la Calzada","province":"Madrid"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608643","sit":"26155537","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:09:13.000+01:00","start":"2026-12-02T02:09:13.000+01:00","road":"VG-4.1","dir":"negative","pk":[19.316],"a":[42.416065,-8.811332],"geo":{"autonomousCommunity":"Galicia","municipality":"Sanxenxo","province":"Pontevedra"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608647","sit":"26155541","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:09:51.000+01:00","start":"2026-12-02T02:09:51.000+01:00","road":"CV-725","dir":"positive","pk":[6.796],"a":[38.83788,0.090247],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Dénia","province":"Alacant/Alicante"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30608652","sit":"26155545","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-02T02:11:00.000+01:00","start":"2026-12-02T02:11:00.000+01:00","road":"A-7","dir":"positive","pk":[315.715],"a":[39.58826,-0.38703],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Moncada","province":"València/Valencia"}}
+{"t":"2026-12-02T01:14:26Z","ev":"open","id":"30570477","sit":"26044863","ver":"45","kind":"GeneralObstruction","types":["roadMaintenance","roadworks","obstructionOnTheRoad"],"status":"active","created":"2026-12-02T02:11:39.000+01:00","start":"2026-12-02T02:11:00.000+01:00","end":"2026-12-02T06:00:00.000+01:00","road":"A-70","dir":"negative","lanes":"_extended","pk":[35.4,5.0],"a":[38.29692,-0.67803],"b":[38.423164,-0.420217],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Sant Joan d'Alacant","province":"Alacant/Alicante"}}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30607074"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30607344"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608292"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608311"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608334"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608343"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608345"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608365"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608466"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608579"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608592"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608606"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608611"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608614"}
+{"t":"2026-12-02T01:14:26Z","ev":"close","id":"30608620"}
