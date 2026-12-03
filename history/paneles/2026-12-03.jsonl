@@ -4985,3 +4985,241 @@
 {"t":"2026-12-03T08:17:27Z","ev":"close","id":"60509.1"}
 {"t":"2026-12-03T08:17:27Z","ev":"close","id":"60510.1"}
 {"t":"2026-12-03T08:17:27Z","ev":"close","id":"61368.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"61463.1","ctrl":"61463","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61516.1","ctrl":"61516","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33"],"time":"2026-12-03T09:21:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61533.1","ctrl":"61533","texts":["KM 341->348"],"picts":["P25","P18"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61539.1","ctrl":"61539","texts":["CON NIEBLA / MODERE / VELOCIDAD","KM 18"],"picts":["P33I","R300I","P18","NEGRO"],"time":"2026-12-03T09:16:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61581.1","ctrl":"61581","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:15:55.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176306.1","ctrl":"176306","picts":["E46"],"time":"2026-12-03T09:19:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176307.1","ctrl":"176307","picts":["E46"],"time":"2026-12-03T09:19:57.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176305.1","ctrl":"176305","picts":["E46"],"time":"2026-12-03T09:19:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176314.1","ctrl":"176314","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:57.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176315.1","ctrl":"176315","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:23:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176316.1","ctrl":"176316","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:57.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176317.1","ctrl":"176317","texts":["PRECAUCION / BANCOS DE / NIEBLA","A 3 KM / VEHICULO / ARCEN DRCHO"],"picts":["0","R300","P32","P17a"],"time":"2026-12-03T09:20:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"168180.1","ctrl":"168180","texts":["LAS ROZAS / A-6 10min"],"picts":["XE90a"],"time":"2026-12-03T09:20:23.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"168181.1","ctrl":"168181","texts":["LAS ROZAS / A-6 10min"],"picts":["XE90a"],"time":"2026-12-03T09:20:46.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"180486.1","ctrl":"180486","texts":["KM 13 -> 15"],"picts":["E21O","P18O"],"time":"2026-12-03T09:16:17.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61713.1","ctrl":"61713","texts":["A 1 KM / KM 15 -> 14"],"picts":["P31"],"time":"2026-12-03T09:17:06.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61724.1","ctrl":"61724","picts":["E46"],"time":"2026-12-03T09:23:24.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61728.1","ctrl":"61728","picts":["E46"],"time":"2026-12-03T09:19:59.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61729.1","ctrl":"61729","picts":["E46"],"time":"2026-12-03T09:19:16.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61730.1","ctrl":"61730","picts":["E46"],"time":"2026-12-03T09:19:05.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61731.1","ctrl":"61731","picts":["E46"],"time":"2026-12-03T09:18:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61732.1","ctrl":"61732","picts":["E46"],"time":"2026-12-03T09:18:54.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61733.1","ctrl":"61733","picts":["E46"],"time":"2026-12-03T09:18:49.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61753.1","ctrl":"61753","texts":["EN M-50 / KM 81 -> 78"],"picts":["P31","NEGRO"],"time":"2026-12-03T09:16:06.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61756.1","ctrl":"61756","texts":["M-40       4 min / PLANTIO    5 min / VILLALBA  21 min","TRAF. LENTO / A 2 KM HASTA / KM 14.2"],"picts":["XE90a","P31"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"160072.1","ctrl":"160072","picts":["R301120"],"time":"2026-12-03T09:23:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61776.1","ctrl":"61776","texts":["M-505      4 min / LAS ROZAS  5 min / VILLALBA  16 min","TRAF. LENTO / HASTA / KM 14.2"],"picts":["XE90a","P31"],"time":"2026-12-03T09:23:15.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61783.1","ctrl":"61783","texts":["LAS ROZAS  3 min / VILLALBA  15 min"],"picts":["XE90a"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61794.1","ctrl":"61794","texts":["M-40       5 min / M-30       9 min / MADRID    11 min","TRAF. LENTO / HASTA / KM 14.8"],"picts":["XE90a","P31"],"time":"2026-12-03T09:23:15.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61809.1","ctrl":"61809","texts":["GALAPAGAR  7 min / VILLALBA   8 min"],"picts":["XE90a"],"time":"2026-12-03T09:22:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61810.1","ctrl":"61810","texts":["LAS ROZAS  3 min / PLANTIO    6 min / MADRID    15 min","TRAF. LENTO / DESDE KM 15.7 / HASTA KM 14.8"],"picts":["XE90a","P31I"],"time":"2026-12-03T09:23:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61831.1","ctrl":"61831","texts":["TORRELOD.  5 min / LAS MATAS  7 min / MADRID    23 min"],"picts":["XE90a"],"time":"2026-12-03T09:15:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61839.1","ctrl":"61839","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:15:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61851.1","ctrl":"61851","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61856.1","ctrl":"61856","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61857.1","ctrl":"61857","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61864.1","ctrl":"61864","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"160227.1","ctrl":"160227","texts":["PRECAUCION / BANCOS / DE NIEBLA","PRECAUCION / BANCOS / DE NIEBLA"],"picts":["P33","R300"],"time":"2026-12-03T09:21:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176658.1","ctrl":"176658","texts":["MODERE / VELOCIDAD"],"picts":["S52O"],"time":"2026-12-03T09:18:59.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61994.1","ctrl":"61994","texts":["PLZ. OURENSE / AC-12 12 Min / AC-11 16 Min"],"picts":["XE90b"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61995.1","ctrl":"61995","texts":["PLZ. OURENSE / AC-11 14 Min / AC-12 10 Min"],"picts":["XE90b"],"time":"2026-12-03T09:18:33.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61997.1","ctrl":"61997","texts":["PLZ. OURENSE / AC-11 14 Min / AC-12  9 Min"],"picts":["XE90b"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176691.1","ctrl":"176691","texts":["MODERE / VELOCIDAD"],"picts":["S52O"],"time":"2026-12-03T09:18:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176693.1","ctrl":"176693","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["P33I"],"time":"2026-12-03T09:18:48.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62011.1","ctrl":"62011","texts":["CAMPOMANES / N-630 1H:32M / AP-66 1H:07M"],"picts":["XE90a"],"time":"2026-12-03T09:15:47.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62012.1","ctrl":"62012","texts":["CAMPOMANES / N-630 1H:20M / AP-66 56 Min"],"picts":["XE90a"],"time":"2026-12-03T09:21:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62013.1","ctrl":"62013","texts":["CAMPOMANES / N-630 1H:21M / AP-66 54 Min"],"picts":["XE90a"],"time":"2026-12-03T09:20:48.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62014.1","ctrl":"62014","texts":["CAMPOMANES / N-630 1H:18M / AP-66 51 Min"],"picts":["XE90a"],"time":"2026-12-03T09:20:49.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62015.1","ctrl":"62015","texts":["CAMPOMANES / AP-66 50 Min / N-630 1H:15M"],"picts":["XE90a"],"time":"2026-12-03T09:18:39.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62020.1","ctrl":"62020","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62022.1","ctrl":"62022","texts":["FENE / AP-9F 18 Min / N-651 32 Min"],"picts":["XE90a"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62025.1","ctrl":"62025","texts":["PLZ. OURENSE / AC-11 14 Min / AC-12 12 Min"],"picts":["XE90b"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62029.1","ctrl":"62029","texts":["KM 17 / OBRAS","FENE / N-651 22 Min / AP-9F 11 Min"],"picts":["P17aO","XE90a"],"time":"2026-12-03T09:20:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62031.1","ctrl":"62031","texts":["A 4 KM / POR OBRAS","A CORUÑA / N-651 51 Min / AP-9F 27 Min"],"picts":["E24O","XE90a"],"time":"2026-12-03T09:22:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62034.1","ctrl":"62034","texts":["A 2 KM / OBRAS","A CORUÑA / AP-9F 14 Min / N-651 33 Min"],"picts":["E23","XE90a"],"time":"2026-12-03T09:20:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62036.1","ctrl":"62036","texts":["EN AP-9F / KM 31 / -->CORUÑA","A CORUÑA / AP-9F 27 Min / N-651 51 Min"],"picts":["E24O","XE90a"],"time":"2026-12-03T09:22:39.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62037.1","ctrl":"62037","texts":["A 2 KM / OBRAS","A CORUÑA / AP-9F 19 Min / N-651 41 Min"],"picts":["P17aO","XE90a"],"time":"2026-12-03T09:16:30.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62039.1","ctrl":"62039","texts":["A CORUÑA / AP-9F 27 Min / N-651 50 Min"],"picts":["XE90a"],"time":"2026-12-03T09:18:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"62047.1","ctrl":"62047","texts":["KM 122 / CARRIL / DERECHO"],"picts":["P18I"],"time":"2026-12-03T09:22:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62085.1","ctrl":"62085","texts":["A 4 KM","CADIZ AP4 29 Min / CADIZ  N4 40 Min"],"picts":["P17a","XE90a"],"time":"2026-12-03T09:18:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62098.1","ctrl":"62098","texts":["PEINADOR  8m / PORTUGAL 20m"],"picts":["XE90a"],"time":"2026-12-03T09:20:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62129.1","ctrl":"62129","texts":["A-68   2 Min / A-2    6 Min"],"picts":["XE90a"],"time":"2026-12-03T09:17:45.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62131.1","ctrl":"62131","texts":["A-2    4 Min / N-232  7 Min / A-68   8 Min"],"picts":["XE90a"],"time":"2026-12-03T09:19:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62132.1","ctrl":"62132","texts":["A-23   3 Min / A-68   8 Min / A-2   12 Min"],"picts":["XE90a"],"time":"2026-12-03T09:23:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"168642.1","ctrl":"168642","texts":["PORTUGAL 24m / PEINADOR 12m"],"picts":["XE90a"],"time":"2026-12-03T09:20:42.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62149.1","ctrl":"62149","texts":["A-2 SENTIDO / MAD.   6 Min / BARC. 10 Min"],"picts":["XE90a"],"time":"2026-12-03T09:21:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62151.1","ctrl":"62151","texts":["@H / @F","@H / @F"],"picts":["NEGRO"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62171.1","ctrl":"62171","texts":["A 1 KM","CADIZ AP4 20 Min / CADIZ  N4 19 Min"],"picts":["E23O","XE90a"],"time":"2026-12-03T09:18:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62172.1","ctrl":"62172","texts":["SEV.  N4 59 Min / SEV. AP4 47 Min"],"picts":["XE90a"],"time":"2026-12-03T09:20:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62183.1","ctrl":"62183","texts":["SANLUCAR 10 Min / CHIPIONA 15 Min"],"picts":["XE90a"],"time":"2026-12-03T09:18:32.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62191.1","ctrl":"62191","texts":["PEGUERA   7m / ANDRATX  12m / P.ANDRATX 17m"],"picts":["XE90a"],"time":"2026-12-03T09:21:33.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62192.1","ctrl":"62192","texts":["MA-20     5m / MARITIM   6m / AEROPORT 24m"],"picts":["XE90b"],"time":"2026-12-03T09:23:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62194.1","ctrl":"62194","texts":["BENDINAT  4m / MAGALUF   9m / AEROPORT 21m"],"picts":["XE90b"],"time":"2026-12-03T09:23:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62195.1","ctrl":"62195","texts":["PORT      9m / AEROPORT 20m"],"picts":["XE90b"],"time":"2026-12-03T09:23:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172788.1","ctrl":"172788","texts":["TUNEL M-12 / KM 0 -> 2","M-12 / KM 0 -> 2"],"picts":["P25O","P18O","E24O"],"time":"2026-12-03T09:16:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62198.1","ctrl":"62198","texts":["CONSELL   9m / LLOSETA  12m / INCA     16m"],"picts":["XE90a"],"time":"2026-12-03T09:23:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62199.1","ctrl":"62199","texts":["A 6 KM / KM 3 => 0","MA-20     6m / MA-30     5m / AEROPORT 16m"],"picts":["P31","XE90a"],"time":"2026-12-03T09:21:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172789.1","ctrl":"172789","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0"],"time":"2026-12-03T09:16:18.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62201.1","ctrl":"62201","texts":["MA-20    11m / MA-30    10m / AEROPORT 20m"],"picts":["XE90a"],"time":"2026-12-03T09:23:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172795.1","ctrl":"172795","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62202.1","ctrl":"62202","texts":["CONSELL   5m / STA.MARIA  7m / BUNYOLA  10m"],"picts":["XE90a"],"time":"2026-12-03T09:21:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62203.1","ctrl":"62203","texts":["A 3 KM / CARRIL IZQ. / OCUPADO","A 3 KM / CARRIL ESQ. / OCUPAT"],"picts":["E24","P32"],"time":"2026-12-03T09:18:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62205.1","ctrl":"62205","texts":["AEROPORT  4 Min / P.MARITIM 10 Min / MA-20  6 Min"],"picts":["XE90a"],"time":"2026-12-03T09:19:04.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62207.1","ctrl":"62207","texts":["EN H-31 A 3 KM / CNTROL VELOCIDAD / POR RADAR","PTE. ODIEL 10 Min / PORTUGAL 31 Min"],"picts":["R301100","XE90a"],"time":"2026-12-03T09:22:42.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172801.1","ctrl":"172801","picts":["0"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172811.1","ctrl":"172811","texts":["HASTA KM 45 / MODERE / VELOCIDAD"],"picts":["R300","P31"],"time":"2026-12-03T09:16:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172809.1","ctrl":"172809","texts":["HASTA KM 32 / MODERE / VELOCIDAD"],"picts":["R300","P31"],"time":"2026-12-03T09:15:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172814.1","ctrl":"172814","texts":["SALIDA 13 / M-40"],"picts":["R300","E70"],"time":"2026-12-03T09:15:55.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"172815.1","ctrl":"172815","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["P33","R300"],"time":"2026-12-03T09:19:23.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172812.1","ctrl":"172812","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["P33","R300"],"time":"2026-12-03T09:15:55.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172819.1","ctrl":"172819","texts":["PRECAUCION / BANCOS DE / NIEBLA","SALIDA 10 / M-40 M-14 / AEROPUERTO"],"picts":["0","R300","E70"],"time":"2026-12-03T09:20:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"172816.1","ctrl":"172816","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["P33","R300"],"time":"2026-12-03T09:18:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172817.1","ctrl":"172817","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172822.1","ctrl":"172822","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:20:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172823.1","ctrl":"172823","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:20:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172820.1","ctrl":"172820","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:23:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172821.1","ctrl":"172821","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172826.1","ctrl":"172826","texts":["A 13.5 KM / KM 147 > 148"],"picts":["P18O","E24O"],"time":"2026-12-03T09:20:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172830.1","ctrl":"172830","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172828.1","ctrl":"172828","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172829.1","ctrl":"172829","texts":["A 2 KM / KM 21 -> 19"],"picts":["P31","NEGRO"],"time":"2026-12-03T09:15:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172838.1","ctrl":"172838","texts":["A 1 KM / KM 11 -> 7"],"picts":["P31"],"time":"2026-12-03T09:15:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172837.1","ctrl":"172837","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172850.1","ctrl":"172850","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R30190","E17"],"time":"2026-12-03T09:15:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172851.1","ctrl":"172851","texts":["SALIDA 12A / => M-40","SALIDA 12A / => M-40"],"picts":["E74","R300"],"time":"2026-12-03T09:16:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172848.1","ctrl":"172848","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:15:45.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172849.1","ctrl":"172849","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:21:48.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172852.1","ctrl":"172852","texts":["A 3 KM / KM 30 -> 27"],"picts":["P31"],"time":"2026-12-03T09:16:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172858.1","ctrl":"172858","texts":["A 6 KM / KM 45 > 51"],"picts":["P31","R300"],"time":"2026-12-03T09:18:33.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172856.1","ctrl":"172856","texts":["HASTA KM 0"],"picts":["P31","R300"],"time":"2026-12-03T09:16:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172863.1","ctrl":"172863","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172860.1","ctrl":"172860","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:18.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172861.1","ctrl":"172861","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301100","E17"],"time":"2026-12-03T09:15:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172864.1","ctrl":"172864","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:15:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172879.1","ctrl":"172879","texts":["M-30","MONCLOA"],"picts":["S7V60","E46","S7V80"],"time":"2026-12-03T09:16:17.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172876.1","ctrl":"172876","texts":["CARRIL / BUS-VAO / CERRADO","LAS ROZAS / A-6      10min"],"picts":["E02","XE90a"],"time":"2026-12-03T09:20:54.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172877.1","ctrl":"172877","texts":["|M-30 / | / MONCLOA|","A 600 M / SOLO BUS / Y MOTO"],"picts":["E46","R401a","E45","R30160"],"time":"2026-12-03T09:16:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172882.1","ctrl":"172882","texts":["M-505      6 min / VILLALBA  18 min","TRAF. LENTO / HASTA / KM 14.2"],"time":"2026-12-03T09:21:21.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172886.1","ctrl":"172886","texts":["A MADRID / SOLO / BUS-VAO","RESTO / VEHICULOS / MADRID"],"picts":["XE214a","E01","S7V60","R401a"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172884.1","ctrl":"172884","texts":["A 3 KM / KM 10 -> 6"],"picts":["P31"],"time":"2026-12-03T09:16:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172885.1","ctrl":"172885","texts":["A MADRID / SOLO / BUS-VAO","RESTO / VEHICULOS / MADRID"],"picts":["XE214a","E01","S7V60","R401a"],"time":"2026-12-03T09:15:45.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172888.1","ctrl":"172888","texts":["CARRIL / BUS-VAO / ABIERTO","ENTRADA A / 1000 METROS / CARRIL DRCHO"],"picts":["XE214a","S53b"],"time":"2026-12-03T09:16:18.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172889.1","ctrl":"172889","texts":["A 7 KM / VIA SERVICIO / KM 26 -> 25"],"picts":["P18O","E23O"],"time":"2026-12-03T09:15:55.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62300.1","ctrl":"62300","texts":["LEON SUR / AP-66 1H:03M / N-630 1H:24M"],"picts":["XE90a"],"time":"2026-12-03T09:20:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172892.1","ctrl":"172892","texts":["PALMA CENTRE / MA-15     2m / MA-19     7m"],"picts":["XE90a"],"time":"2026-12-03T09:21:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62302.1","ctrl":"62302","texts":["EN AP-66 / KM 77 / POR OBRAS","LEON SUR / AP-66 1H:01M / N-630 1H:22M"],"picts":["P17bO","XE90a"],"time":"2026-12-03T09:22:46.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"172893.1","ctrl":"172893","texts":["PALMA CENTRE / MA-15     3m / MA-30     6m"],"picts":["XE90a"],"time":"2026-12-03T09:21:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181118.1","ctrl":"181118","picts":["E46"],"time":"2026-12-03T09:20:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181119.1","ctrl":"181119","picts":["E46"],"time":"2026-12-03T09:20:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62335.1","ctrl":"62335","texts":["CAMPOMANES / AP-66 1H:26M / N-630 1H:38M"],"picts":["XE90a"],"time":"2026-12-03T09:20:45.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181117.1","ctrl":"181117","picts":["E46"],"time":"2026-12-03T09:20:44.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181122.1","ctrl":"181122","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:25.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181123.1","ctrl":"181123","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181124.1","ctrl":"181124","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:20:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62348.1","ctrl":"62348","texts":["KM 43 / OBRAS"],"picts":["P17aO"],"time":"2026-12-03T09:23:42.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"181134.1","ctrl":"181134","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:18.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"177099.1","ctrl":"177099","texts":["EN ACCESO / A-357 / -> MALAGA"],"picts":["P31"],"time":"2026-12-03T09:18:38.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"62451.1","ctrl":"62451","texts":["PANEL / LUMINOSO / EN PRUEBAS","ABCDEFGHIJKL / MNOPQRSTUVWX / YZ1234567890"],"picts":["0","R30040I"],"time":"2026-12-03T09:21:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62453.1","ctrl":"62453","texts":["UIB       5m / VALLDEM. 16m / ESPORLES 13m"],"picts":["XE90a"],"time":"2026-12-03T09:23:30.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62457.1","ctrl":"62457","texts":["A 21 KM / KM 36 -> 38","A 21 KM / KM 36 -> 38"],"picts":["E24O","P18O"],"time":"2026-12-03T09:15:55.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"62473.1","ctrl":"62473","texts":["KM 123"],"picts":["P18I","NEGRO"],"time":"2026-12-03T09:21:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"177201.1","ctrl":"177201","texts":["EN ACCESO / A-357 / -> MALAGA"],"picts":["P31"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"165348.1","ctrl":"165348","texts":["MA-20    10m / MARITIM  12m / MA-30     8m"],"picts":["XE90a"],"time":"2026-12-03T09:23:36.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"165366.1","ctrl":"165366","texts":["CAMPOS   10m / SANTANYI 22m / FELANITX 21m"],"picts":["XE90a"],"time":"2026-12-03T09:19:42.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"165365.1","ctrl":"165365","texts":["C.BLAVA   4m / PIL·LARI  7m / AEROPORT 14m"],"picts":["XE90a"],"time":"2026-12-03T09:15:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"186195.1","ctrl":"186195","texts":["A 4 KM / KM 70 -> 72"],"picts":["P31","NEGRO"],"time":"2026-12-03T09:16:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"174118.1","ctrl":"174118","texts":["MA-20  4 Min / MA-13  8 Min / MA-15  4 Min"],"picts":["XE90a"],"time":"2026-12-03T09:18:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"174117.1","ctrl":"174117","texts":["PALMA CENTRE PER / MA-20  3 Min / P.MARITIM  6 Min"],"picts":["XE90a"],"time":"2026-12-03T09:19:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"174414.1","ctrl":"174414","texts":["CARRIL / BUS-VAO / ABIERTO","A 3 KM / ENTRADA POR / CARRIL DRCHO"],"picts":["E01","XE214a","R106"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"166449.1","ctrl":"166449","texts":["PRECAUCION / BANCOS DE / NIEBLA","PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"166478.1","ctrl":"166478","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:18:59.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60027.1","ctrl":"60027","texts":["A 1 KM / LONG.= 3 KM"],"picts":["P18O","S52O"],"time":"2026-12-03T09:18:54.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60034.1","ctrl":"60034","texts":["SALIDA 350 / VEHICULO / AVERIADO"],"picts":["P32I","P17aI"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60035.1","ctrl":"60035","texts":["CORTADA / N-220"],"picts":["P18O","NEGRO"],"time":"2026-12-03T09:18:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60036.1","ctrl":"60036","texts":["A-3 / ENTRADA / VALENCIA","V-30 / AMBOS / SENTIDOS"],"picts":["R300I","P31I"],"time":"2026-12-03T09:19:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60048.1","ctrl":"60048","texts":["CONTROLES / MOVILES / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"166558.1","ctrl":"166558","texts":["DESVIO KM 20 / CORTADO","DIR. BURGOS / POR A-62 / KM 128"],"picts":["E64","R300","NEGRO"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60073.1","ctrl":"60073","texts":["A 5 KM / LONG.= 2 KM"],"picts":["P31I","P32I"],"time":"2026-12-03T09:17:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60105.1","ctrl":"60105","texts":["VELOCIDAD / CONTROLADA / POR RADAR","VELOCITAT / CONTROLADA / PER RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:18:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60135.1","ctrl":"60135","texts":["A 1 KM / DESVIO"],"picts":["E63","P18O"],"time":"2026-12-03T09:18:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60141.1","ctrl":"60141","texts":["ENLACE A-7 / -> ALICANTE"],"picts":["P31I","NEGRO"],"time":"2026-12-03T09:18:59.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60142.1","ctrl":"60142","texts":["MODERE / VELOCIDAD"],"picts":["R300I","P31I"],"time":"2026-12-03T09:18:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"60149.1","ctrl":"60149","texts":["XXXPANELXXXX / XXLUMINOSOXX / XENXPRUEBASX"],"picts":["R417"],"time":"2026-12-03T09:23:28.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"174842.1","ctrl":"174842","texts":["A 2 KM / KM 64->66"],"picts":["P31"],"time":"2026-12-03T09:18:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60161.1","ctrl":"60161","texts":["A 2 KM / VEHICULO / AVERIADO"],"picts":["P32I","P17aI"],"time":"2026-12-03T09:18:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60163.1","ctrl":"60163","texts":["A 2 KM / RADAR / DE TRAMO","EN TUNEL / ORTEGA / PRADOS"],"picts":["E17"],"time":"2026-12-03T09:22:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60164.1","ctrl":"60164","texts":["HASTA SALIDA / UNIVERSIDAD / A-357"],"picts":["R300","P31"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60213.1","ctrl":"60213","texts":["CONTROL / VELOCIDAD / EN TRAMO"],"picts":["R30180","E17"],"time":"2026-12-03T09:22:54.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60215.1","ctrl":"60215","texts":["VELOCIDAD / CONTROLADA / POR RADAR","VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301100I","E17"],"time":"2026-12-03T09:22:54.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"179001.1","ctrl":"179001","texts":["BUNYOLA   5m / SOLLER   13m / P.SOLLER 19m"],"picts":["XE90a"],"time":"2026-12-03T09:19:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60224.1","ctrl":"60224","texts":["SOL BAJO / MODERE / VELOCIDAD"],"picts":["P33"],"time":"2026-12-03T09:18:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60257.1","ctrl":"60257","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60258.1","ctrl":"60258","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"179067.1","ctrl":"179067","texts":["HASTA KM 20 / MODERE / VELOCIDAD","A 1 KM / VIA SERVICIO"],"picts":["P31","R300","P32","P17b"],"time":"2026-12-03T09:23:15.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60306.1","ctrl":"60306","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120I","E17"],"time":"2026-12-03T09:16:29.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60310.1","ctrl":"60310","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:13.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60324.1","ctrl":"60324","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60328.1","ctrl":"60328","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60351.1","ctrl":"60351","texts":["CON NIEBLA / MODERE / VELOCIDAD"],"picts":["P33","R300"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60361.1","ctrl":"60361","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R301120","E17"],"time":"2026-12-03T09:21:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60380.1","ctrl":"60380","texts":["EN 1 KM / OBRAS"],"picts":["E23O"],"time":"2026-12-03T09:21:24.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60392.1","ctrl":"60392","texts":["DIR. MADRID / A-2   12 Min / Z-40  23 Min"],"picts":["XE90b"],"time":"2026-12-03T09:19:40.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"60442.1","ctrl":"60442","texts":["SALIDA 5","BORMUJOS"],"picts":["P31I"],"time":"2026-12-03T09:22:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60461.1","ctrl":"60461","texts":["SALIDA 6","HUELVA    42 Min / MATLASCA. 48 Min"],"picts":["P17a","XE90a"],"time":"2026-12-03T09:22:41.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60482.1","ctrl":"60482","texts":["VEHICULO 20T / HUELVA-MERID / POR A4 CADIZ"],"picts":["R406","NEGRO"],"time":"2026-12-03T09:18:58.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60483.1","ctrl":"60483","texts":["VEHICULO 20 T / HUELVA-MERIDA / POR SALIDA 549","CADIZ AP4 56 Min / CADIZ  N4 1H:18M"],"picts":["R406","XE90a"],"time":"2026-12-03T09:22:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60487.1","ctrl":"60487","texts":["CADIZ AP4 51 Min / CADIZ  N4 1H:12M"],"picts":["XE90a"],"time":"2026-12-03T09:20:35.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60511.1","ctrl":"60511","texts":["DESVIO / OBLIGATORIO / A 1 KM"],"picts":["XR10720t","P18"],"time":"2026-12-03T09:19:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60556.1","ctrl":"60556","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["R300I","P33I"],"time":"2026-12-03T09:23:43.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60562.1","ctrl":"60562","texts":["PRECAUCION / BANCOS / DE NIEBLA"],"picts":["P33I","NEGRO"],"time":"2026-12-03T09:18:59.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60599.1","ctrl":"60599","texts":["A 8 KM / MAQUINA / MOVIL","A 8 KM / MAQUINA / MOVIL"],"picts":["P18O","E24O"],"time":"2026-12-03T09:16:14.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60657.1","ctrl":"60657","texts":["SEVILLA POR / AP-4  44 Min / N-4   1H:05M"],"picts":["XE90a"],"time":"2026-12-03T09:22:40.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60686.1","ctrl":"60686","texts":["PRECAUCION / ZONA DE / OBRAS"],"picts":["R30150","P18"],"time":"2026-12-03T09:18:38.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60692.1","ctrl":"60692","texts":["PROXIMAS","PLZ. OURENSE / AC-12 13 Min / AC-11 17 Min"],"picts":["P31","XE90b"],"time":"2026-12-03T09:20:34.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60697.1","ctrl":"60697","texts":["FENE / AP-9F  7 Min / N-651  9 Min"],"picts":["XE90a"],"time":"2026-12-03T09:18:37.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60699.1","ctrl":"60699","texts":["A CORUÑA / AP-9F 23 Min / N-651 47 Min"],"picts":["XE90a"],"time":"2026-12-03T09:22:38.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60713.1","ctrl":"60713","texts":["PANEL / LUMINOSO / EN PRUEBAS"],"picts":["S118"],"time":"2026-12-03T09:20:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"60801.1","ctrl":"60801","texts":["PEINADOR  3m / P RANDE  10m"],"picts":["XE90a"],"time":"2026-12-03T09:23:32.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"60951.1","ctrl":"60951","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["R300I","R300"],"time":"2026-12-03T09:19:03.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61001.1","ctrl":"61001","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:23:02.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61006.1","ctrl":"61006","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:16:00.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"167506.1","ctrl":"167506","texts":["A MADRID / SOLO / BUS-VAO","M-30 POR / BUSVAO    8m / A-6      17m"],"picts":["R106","0","XE90b"],"time":"2026-12-03T09:18:48.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61010.1","ctrl":"61010","texts":["HASTA KM 73 / CORTADO / CARRIL DRCHO"],"picts":["P18O","E47"],"time":"2026-12-03T09:15:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61011.1","ctrl":"61011","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:16:00.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61013.1","ctrl":"61013","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:16:16.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61014.1","ctrl":"61014","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:15:49.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61015.1","ctrl":"61015","texts":["CONTROL / MOVIL / DE VELOCIDAD"],"picts":["E17"],"time":"2026-12-03T09:15:50.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61087.1","ctrl":"61087","texts":["PRECAUCION / BANCOS DE / NIEBLA","PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61088.1","ctrl":"61088","texts":["PRECAUCION / BANCOS DE / NIEBLA","PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61089.1","ctrl":"61089","texts":["PRECAUCION / BANCOS DE / NIEBLA","PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:19.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61092.1","ctrl":"61092","texts":["A 5 KM / KM 236-> 239"],"picts":["P18O","E23O"],"time":"2026-12-03T09:16:11.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"open","id":"61116.1","ctrl":"61116","texts":["A 3 KM / KM 261"],"picts":["P32","S118"],"time":"2026-12-03T09:21:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61141.1","ctrl":"61141","texts":["A 600 M / CAMION / CARRIL DCHO"],"picts":["P32","S52"],"time":"2026-12-03T09:17:53.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61142.1","ctrl":"61142","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:16:03.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61150.1","ctrl":"61150","texts":["VELOCIDAD / CONTROLADA / POR RADAR"],"picts":["R30190I","E17"],"time":"2026-12-03T09:22:48.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61155.1","ctrl":"61155","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:20:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61160.1","ctrl":"61160","texts":["PANEL / EN / PRUEBAS"],"picts":["S11","R417"],"time":"2026-12-03T09:23:38.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61324.1","ctrl":"61324","texts":["A 4 KM / POR OBRAS"],"picts":["0"],"time":"2026-12-03T09:17:56.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61326.1","ctrl":"61326","texts":["AWAI / DISPONIBLE / DESCARGA APP","AUTOPISTAS / AP-6 / AP-61 AP-51"],"picts":["0","S118"],"time":"2026-12-03T09:18:26.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61353.1","ctrl":"61353","texts":["KM 5 -> 4"],"picts":["E21O","P18O"],"time":"2026-12-03T09:16:01.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61358.1","ctrl":"61358","texts":["A 1.5 KM / KM 15.5 / RAMAL ENTRD","A 1 KM / KM 16 => 11"],"picts":["P18O","E24O","P31","R300"],"time":"2026-12-03T09:17:15.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61363.1","ctrl":"61363","texts":["A 5 KM / KM 29 => 33"],"picts":["P31I","R300I"],"time":"2026-12-03T09:15:33.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61366.1","ctrl":"61366","texts":["A 5,5 KM / KM 28 -> 21"],"picts":["P31","R300"],"time":"2026-12-03T09:16:06.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"167864.1","ctrl":"167864","texts":["CARRIL DCHO. / SOLO BUS-VAO / EN 1400 M."],"picts":["XE217d","XE214a"],"time":"2026-12-03T09:19:07.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"167871.1","ctrl":"167871","texts":["EN A-7056 / CARRIL DCHO. / SOLO BUS-VAO"],"picts":["S53b","XE214a"],"time":"2026-12-03T09:18:38.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"176067.1","ctrl":"176067","texts":["MA-1/ANDRATX PER / MA-20  9 Min / P.MARITIM 13 Min"],"picts":["XE90b"],"time":"2026-12-03T09:20:30.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61377.1","ctrl":"61377","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300"],"time":"2026-12-03T09:16:12.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61389.1","ctrl":"61389","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:22:22.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"change","id":"61429.1","ctrl":"61429","texts":["PRECAUCION / BANCOS DE / NIEBLA"],"picts":["0","R300I"],"time":"2026-12-03T09:20:29.000+01:00"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"61723.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"61780.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"61801.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"172799.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"181120.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"181121.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"60075.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"60079.1"}
+{"t":"2026-12-03T08:27:00Z","ev":"close","id":"61360.1"}
