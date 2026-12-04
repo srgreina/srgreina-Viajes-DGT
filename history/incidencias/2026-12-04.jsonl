@@ -544,3 +544,14 @@
 {"t":"2026-12-04T03:03:51Z","ev":"close","id":"30681611"}
 {"t":"2026-12-04T03:03:51Z","ev":"close","id":"30681622"}
 {"t":"2026-12-04T03:03:51Z","ev":"close","id":"30681646"}
+{"t":"2026-12-04T03:13:19Z","ev":"change","id":"30681610","sit":"26223444","ver":"2","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-04T03:26:57.000+01:00","start":"2026-12-04T04:04:04.000+01:00","road":"A-31","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[147.0,145.0],"a":[38.88268,-1.102805],"b":[38.87777,-1.123294],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Almansa","province":"Albacete"}}
+{"t":"2026-12-04T03:13:19Z","ev":"open","id":"30681663","sit":"26223495","ver":"2","kind":"GeneralObstruction","types":["roadMaintenance","roadworks","obstructionOnTheRoad"],"status":"active","created":"2026-12-04T04:10:07.000+01:00","start":"2026-12-04T04:10:00.000+01:00","end":"2026-12-04T06:00:00.000+01:00","road":"A-70","dir":"negative","lanes":"_extended","pk":[23.0,5.0],"a":[38.329845,-0.556014],"b":[38.423164,-0.420217],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Sant Joan d'Alacant","province":"Alacant/Alicante"}}
+{"t":"2026-12-04T03:13:19Z","ev":"open","id":"30681671","sit":"26223503","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:08:08.000+01:00","start":"2026-12-04T04:08:08.000+01:00","road":"CM-3107","dir":"positive","pk":[44.185],"a":[39.0155,-3.359773],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Manzanares","province":"Ciudad Real"}}
+{"t":"2026-12-04T03:13:19Z","ev":"open","id":"30681672","sit":"26223504","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:09:17.000+01:00","start":"2026-12-04T04:09:17.000+01:00","road":"A-357","dir":"negative","pk":[23.559],"a":[36.874302,-4.838007],"geo":{"autonomousCommunity":"Andalucía","municipality":"Ardales","province":"Málaga"}}
+{"t":"2026-12-04T03:13:19Z","ev":"open","id":"30681676","sit":"26223508","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:11:31.000+01:00","start":"2026-12-04T04:11:31.000+01:00","road":"DP-0509","dir":"positive","pk":[1.256],"a":[43.315216,-8.505],"geo":{"autonomousCommunity":"Galicia","municipality":"Arteixo","province":"A Coruña"}}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30680798"}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30679857"}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30681600"}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30681607"}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30681624"}
+{"t":"2026-12-04T03:13:19Z","ev":"close","id":"30681658"}
