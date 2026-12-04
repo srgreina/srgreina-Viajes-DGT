@@ -384,3 +384,22 @@
 {"t":"2026-12-04T01:19:14Z","ev":"close","id":"30681225"}
 {"t":"2026-12-04T01:19:14Z","ev":"close","id":"30681229"}
 {"t":"2026-12-04T01:19:14Z","ev":"close","id":"30681230"}
+{"t":"2026-12-04T01:28:43Z","ev":"open","id":"30681286","sit":"26223316","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T02:26:12.000+01:00","start":"2026-12-04T02:26:12.000+01:00","road":"A-52","dir":"negative","pk":[3.59],"a":[42.04507,-5.71732],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Villabrázaro","province":"Zamora"}}
+{"t":"2026-12-04T01:28:43Z","ev":"open","id":"30681103","sit":"26223137","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-04T02:26:37.000+01:00","start":"2026-12-04T02:26:00.000+01:00","end":"2026-12-04T05:30:00.000+01:00","road":"A-2","dir":"negative","lanes":"rightLane","pk":[14.0,13.0],"a":[40.448753,-3.54967],"b":[40.44964,-3.561437],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-04T01:28:43Z","ev":"open","id":"30681287","sit":"26223303","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-04T02:27:08.000+01:00","start":"2026-12-04T02:26:44.000+01:00","road":"AP-2","dir":"negative","lanes":"_extended","pk":[19.807],"a":[41.597145,-0.690449],"geo":{"autonomousCommunity":"Aragón","municipality":"Nuez de Ebro","province":"Zaragoza"}}
+{"t":"2026-12-04T01:28:43Z","ev":"open","id":"30681273","sit":"26223304","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T02:19:40.000+01:00","start":"2026-12-04T02:19:40.000+01:00","road":"A-7","dir":"negative","pk":[995.042],"a":[36.684036,-4.526302],"geo":{"autonomousCommunity":"Andalucía","municipality":"Alhaurín de la Torre","province":"Málaga"}}
+{"t":"2026-12-04T01:28:43Z","ev":"open","id":"30681288","sit":"26223304","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-04T02:27:16.000+01:00","start":"2026-12-04T02:26:50.000+01:00","road":"A-7","dir":"negative","lanes":"_extended","pk":[995.042],"a":[36.68401,-4.526426],"geo":{"autonomousCommunity":"Andalucía","municipality":"Alhaurín de la Torre","province":"Málaga"}}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30346687"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30346667"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30680456"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681106"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681090"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30680891"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681224"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681170"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681243"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681255"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681256"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681262"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681266"}
+{"t":"2026-12-04T01:28:43Z","ev":"close","id":"30681270"}
