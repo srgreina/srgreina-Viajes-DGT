@@ -583,3 +583,17 @@
 {"t":"2026-12-04T03:41:41Z","ev":"close","id":"30681377"}
 {"t":"2026-12-04T03:41:41Z","ev":"close","id":"30681587"}
 {"t":"2026-12-04T03:41:41Z","ev":"close","id":"30681671"}
+{"t":"2026-12-04T03:51:09Z","ev":"change","id":"30681589","sit":"26223396","ver":"7","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-04T03:17:29.000+01:00","start":"2026-12-04T04:44:14.000+01:00","road":"A-3","dir":"both","pk":[298.0,274.0],"a":[39.467308,-0.99464],"b":[39.562107,-1.227541],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Utiel","province":"València/Valencia"}}
+{"t":"2026-12-04T03:51:09Z","ev":"open","id":"30681729","sit":"26223561","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:44:52.000+01:00","start":"2026-12-04T04:44:52.000+01:00","road":"A-4","dir":"positive","pk":[8.591],"a":[40.344822,-3.672911],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-04T03:51:09Z","ev":"open","id":"30681731","sit":"26223563","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:48:10.000+01:00","start":"2026-12-04T04:48:10.000+01:00","road":"A-367","dir":"positive","pk":[10.949],"a":[36.934525,-4.960538],"geo":{"autonomousCommunity":"Andalucía","municipality":"Teba","province":"Málaga"}}
+{"t":"2026-12-04T03:51:09Z","ev":"open","id":"30681732","sit":"26223564","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-04T04:48:18.000+01:00","start":"2026-12-04T04:48:18.000+01:00","road":"N-340","dir":"negative","pk":[321.995],"a":[36.744503,-3.631155],"geo":{"autonomousCommunity":"Andalucía","municipality":"Salobreña","province":"Granada"}}
+{"t":"2026-12-04T03:51:09Z","ev":"change","id":"30680546","sit":"26222594","ver":"2","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-04T00:08:19.000+01:00","start":"2026-12-04T04:49:19.000+01:00","road":"A-4","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[28.0,240.0],"a":[40.179142,-3.669138],"b":[38.444973,-3.497029],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Almuradiel","province":"Ciudad Real"}}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30421081"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30679031"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30679510"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30680140"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30681260"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30681394"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30681712"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30681719"}
+{"t":"2026-12-04T03:51:09Z","ev":"close","id":"30681720"}
