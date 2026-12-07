@@ -518,3 +518,14 @@
 {"t":"2026-12-07T04:20:35Z","ev":"close","id":"30777366"}
 {"t":"2026-12-07T04:20:35Z","ev":"close","id":"30777388"}
 {"t":"2026-12-07T04:20:35Z","ev":"close","id":"30777416"}
+{"t":"2026-12-07T04:30:09Z","ev":"open","id":"30777434","sit":"26315340","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:20:52.000+01:00","start":"2026-12-07T05:20:52.000+01:00","road":"M-50","dir":"negative","pk":[56.442],"a":[40.309757,-3.793506],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Leganés","province":"Madrid"}}
+{"t":"2026-12-07T04:30:09Z","ev":"open","id":"30777442","sit":"26315347","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:23:05.000+01:00","start":"2026-12-07T05:23:05.000+01:00","road":"A-5","dir":"negative","pk":[5.988],"a":[40.39982,-3.763534],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-07T04:30:09Z","ev":"open","id":"30777446","sit":"26315351","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:24:58.000+01:00","start":"2026-12-07T05:24:58.000+01:00","road":"N-630","dir":"negative","pk":[502.289],"a":[39.839985,-6.348161],"geo":{"autonomousCommunity":"Extremadura","municipality":"Cañaveral","province":"Cáceres"}}
+{"t":"2026-12-07T04:30:09Z","ev":"open","id":"30777451","sit":"26315356","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-07T05:29:33.000+01:00","start":"2026-12-07T05:29:33.000+01:00","road":"M-604","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[41.6,38.0],"a":[40.82335,-3.960516],"b":[40.83261,-3.934897],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Rascafría","province":"Madrid"}}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30775985"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30775992"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30777308"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30777343"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30777420"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30777429"}
+{"t":"2026-12-07T04:30:09Z","ev":"close","id":"30777430"}
