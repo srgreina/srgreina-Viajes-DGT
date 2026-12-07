@@ -468,3 +468,17 @@
 {"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777326"}
 {"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777353"}
 {"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777355"}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777376","sit":"26315283","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:43:51.000+01:00","start":"2026-12-07T04:43:51.000+01:00","road":"EX-103","dir":"negative","pk":[40.349],"a":[39.021355,-5.228884],"geo":{"autonomousCommunity":"Extremadura","municipality":"Talarrubias","province":"Badajoz"}}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777380","sit":"26315287","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:45:47.000+01:00","start":"2026-12-07T04:45:47.000+01:00","road":"N-322","dir":"positive","pk":[224.449],"a":[38.35508,-2.793897],"geo":{"autonomousCommunity":"Andalucía","municipality":"Puente de Génave","province":"Jaén"}}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777381","sit":"26315288","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:46:34.000+01:00","start":"2026-12-07T04:46:34.000+01:00","road":"N-550","dir":"positive","pk":[111.639],"a":[42.49065,-8.640432],"geo":{"autonomousCommunity":"Galicia","municipality":"Pontevedra","province":"Pontevedra"}}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777382","sit":"26315289","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2026-12-07T04:46:42.000+01:00","start":"2026-12-07T04:46:42.000+01:00","road":"A-42","dir":"positive","lanes":"rightLane","pk":[20.3],"a":[40.250954,-3.773211],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Fuenlabrada","province":"Madrid"}}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777384","sit":"26315291","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:48:47.000+01:00","start":"2026-12-07T04:48:47.000+01:00","road":"A-6","dir":"negative","pk":[203.905],"a":[41.634033,-5.187512],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Mota del Marqués","province":"Valladolid"}}
+{"t":"2026-12-07T03:52:06Z","ev":"open","id":"30777385","sit":"26315292","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:50:09.000+01:00","start":"2026-12-07T04:50:09.000+01:00","road":"T-511","dir":"negative","pk":[0.281],"a":[38.243034,-1.423465],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Cieza","province":"Murcia"}}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777113"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777265"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777286"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777317"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777345"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777350"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777365"}
+{"t":"2026-12-07T03:52:06Z","ev":"close","id":"30777374"}
