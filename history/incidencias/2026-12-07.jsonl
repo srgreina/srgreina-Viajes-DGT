@@ -632,3 +632,20 @@
 {"t":"2026-12-07T05:26:52Z","ev":"close","id":"30777517"}
 {"t":"2026-12-07T05:26:52Z","ev":"close","id":"30777556"}
 {"t":"2026-12-07T05:26:52Z","ev":"close","id":"30777557"}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777617","sit":"26315508","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["obstruction","objectOnTheRoad","laneClosures"],"status":"active","created":"2026-12-07T06:31:07.000+01:00","start":"2026-12-07T06:31:07.000+01:00","road":"A-4","dir":"negative","lanes":"rightLane","pk":[516.0],"a":[37.462246,-5.732309],"geo":{"autonomousCommunity":"Andalucía","municipality":"Carmona","province":"Sevilla"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777618","sit":"26315508","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["obstruction","objectOnTheRoad","narrowLanes"],"status":"active","created":"2026-12-07T06:31:07.000+01:00","start":"2026-12-07T06:31:07.000+01:00","road":"A-4","dir":"negative","pk":[516.0],"a":[37.462246,-5.732309],"geo":{"autonomousCommunity":"Andalucía","municipality":"Carmona","province":"Sevilla"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777629","sit":"26315519","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T06:33:30.000+01:00","start":"2026-12-07T06:33:30.000+01:00","road":"A-52","dir":"negative","pk":[94.303],"a":[42.037884,-6.773144],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Requejo","province":"Zamora"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777630","sit":"26315520","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T06:33:51.000+01:00","start":"2026-12-07T06:33:51.000+01:00","road":"SE-9209","dir":"positive","pk":[0.761],"a":[37.301155,-4.883955],"geo":{"autonomousCommunity":"Andalucía","municipality":"Estepa","province":"Sevilla"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777638","sit":"26309015","ver":"3","kind":"GeneralInstructionOrMessageToRoadUsers","types":["poorEnvironment","snowfall","noOvertaking"],"status":"active","created":"2026-12-07T06:35:22.000+01:00","start":"2026-12-07T06:35:21.000+01:00","road":"A-1178","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[20.0,30.0],"a":[37.265663,-2.505931],"b":[37.204197,-2.524702],"geo":{"autonomousCommunity":"Andalucía","municipality":"Olula de Castro","province":"Almería"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777639","sit":"26309015","ver":"3","kind":"SpeedManagement","types":["poorEnvironment","snowfall","speedRestrictionInOperation"],"status":"active","created":"2026-12-07T06:35:22.000+01:00","start":"2026-12-07T06:35:21.000+01:00","road":"A-1178","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[20.0,30.0],"a":[37.265663,-2.505931],"b":[37.204197,-2.524702],"geo":{"autonomousCommunity":"Andalucía","municipality":"Olula de Castro","province":"Almería"}}
+{"t":"2026-12-07T05:36:18Z","ev":"open","id":"30777640","sit":"26309015","ver":"3","kind":"RoadOrCarriagewayOrLaneManagement","types":["poorEnvironment","snowfall","doNotUseSpecifiedLanesOrCarriageways"],"status":"active","created":"2026-12-07T06:35:22.000+01:00","start":"2026-12-07T06:35:21.000+01:00","road":"A-1178","dir":"both","lanes":"allLanesCompleteCarriageway","veh":"heavyVehicle","pk":[20.0,30.0],"a":[37.265663,-2.505931],"b":[37.204197,-2.524702],"geo":{"autonomousCommunity":"Andalucía","municipality":"Olula de Castro","province":"Almería"}}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30758551"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30774350"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30774349"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30774348"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777130"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777393"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777470"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777482"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777558"}
+{"t":"2026-12-07T05:36:18Z","ev":"close","id":"30777601"}
