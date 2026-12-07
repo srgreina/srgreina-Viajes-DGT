@@ -462,3 +462,9 @@
 {"t":"2026-12-07T03:33:01Z","ev":"close","id":"30777284"}
 {"t":"2026-12-07T03:33:01Z","ev":"close","id":"30777346"}
 {"t":"2026-12-07T03:33:01Z","ev":"close","id":"30777352"}
+{"t":"2026-12-07T03:42:35Z","ev":"open","id":"30777366","sit":"26315273","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:33:18.000+01:00","start":"2026-12-07T04:33:18.000+01:00","road":"A-7","dir":"negative","pk":[567.813],"a":[38.026672,-1.162561],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Murcia","province":"Murcia"}}
+{"t":"2026-12-07T03:42:35Z","ev":"open","id":"30777374","sit":"26315281","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T04:40:19.000+01:00","start":"2026-12-07T04:40:19.000+01:00","road":"GR-43","dir":"negative","pk":[1.845],"a":[37.257122,-3.765185],"geo":{"autonomousCommunity":"Andalucía","municipality":"Pinos Puente","province":"Granada"}}
+{"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777148"}
+{"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777326"}
+{"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777353"}
+{"t":"2026-12-07T03:42:35Z","ev":"close","id":"30777355"}
