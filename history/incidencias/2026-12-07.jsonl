@@ -556,3 +556,14 @@
 {"t":"2026-12-07T04:49:01Z","ev":"close","id":"30777339"}
 {"t":"2026-12-07T04:49:01Z","ev":"close","id":"30777412"}
 {"t":"2026-12-07T04:49:01Z","ev":"close","id":"30777462"}
+{"t":"2026-12-07T04:58:29Z","ev":"open","id":"30777490","sit":"26315395","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:49:13.000+01:00","start":"2026-12-07T05:49:13.000+01:00","road":"A-3","dir":"positive","pk":[93.334],"a":[39.9506,-2.90326],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Villarrubio","province":"Cuenca"}}
+{"t":"2026-12-07T04:58:29Z","ev":"open","id":"30777492","sit":"26315397","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:49:53.000+01:00","start":"2026-12-07T05:49:53.000+01:00","road":"A-2","dir":"positive","pk":[73.221],"a":[40.746624,-3.031955],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Torija","province":"Guadalajara"}}
+{"t":"2026-12-07T04:58:29Z","ev":"open","id":"30777501","sit":"26315406","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-07T05:54:47.000+01:00","start":"2026-12-07T05:54:47.000+01:00","road":"M-50","dir":"negative","pk":[27.469],"a":[40.386307,-3.540809],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Rivas-Vaciamadrid","province":"Madrid"}}
+{"t":"2026-12-07T04:58:29Z","ev":"open","id":"30777503","sit":"26315408","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["obstruction","objectOnTheRoad","narrowLanes"],"status":"active","created":"2026-12-07T05:55:25.000+01:00","start":"2026-12-07T05:55:25.000+01:00","road":"A-2","dir":"negative","lanes":"leftLane","pk":[294.0],"a":[41.54604,-1.141296],"geo":{"autonomousCommunity":"Aragón","municipality":"La Muela","province":"Zaragoza"}}
+{"t":"2026-12-07T04:58:29Z","ev":"open","id":"30777504","sit":"26315401","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2026-12-07T05:55:33.000+01:00","start":"2026-12-07T05:54:59.000+01:00","road":"A-2","dir":"negative","lanes":"_extended","pk":[329.32],"a":[41.664223,-0.799502],"geo":{"autonomousCommunity":"Aragón","municipality":"Villamayor de Gállego","province":"Zaragoza"}}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30776922"}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30777351"}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30777391"}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30777392"}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30777432"}
+{"t":"2026-12-07T04:58:29Z","ev":"close","id":"30777481"}
