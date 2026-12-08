@@ -1133,3 +1133,29 @@
 {"t":"2026-12-08T07:15:59Z","ev":"close","id":"30802170"}
 {"t":"2026-12-08T07:15:59Z","ev":"close","id":"30802217"}
 {"t":"2026-12-08T07:15:59Z","ev":"close","id":"30802223"}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802342","sit":"26339244","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:16:33.000+01:00","start":"2026-12-08T08:16:33.000+01:00","road":"A-22","dir":"positive","pk":[37.388],"a":[41.87291,0.252505],"geo":{"autonomousCommunity":"Aragón","municipality":"Monzón","province":"Huesca"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802343","sit":"26339245","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-08T08:16:47.000+01:00","start":"2026-12-08T08:16:47.000+01:00","road":"A-62","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[318.0,355.0],"a":[40.653,-6.454453],"b":[40.610874,-6.816138],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Fuentes de Oñoro","province":"Salamanca"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802345","sit":"26339247","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:17:04.000+01:00","start":"2026-12-08T08:17:04.000+01:00","road":"CC-131","dir":"negative","pk":[0.964],"a":[40.308754,-6.275137],"geo":{"autonomousCommunity":"Extremadura","municipality":"Caminomorisco","province":"Cáceres"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802365","sit":"26339267","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:18:25.000+01:00","start":"2026-12-08T08:18:25.000+01:00","road":"CA-331","dir":"positive","pk":[0.721],"a":[43.334057,-4.05352],"geo":{"autonomousCommunity":"Cantabria","municipality":"Torrelavega","province":"Cantabria"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802367","sit":"26339269","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:18:25.000+01:00","start":"2026-12-08T08:18:25.000+01:00","road":"VS-M-50-C","dir":"positive","pk":[83.356],"a":[40.509766,-3.898361],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Las Rozas de Madrid","province":"Madrid"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802369","sit":"26339271","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:19:00.000+01:00","start":"2026-12-08T08:19:00.000+01:00","road":"TF-66","dir":"positive","pk":[5.296],"a":[28.052917,-16.678654],"geo":{"autonomousCommunity":"Canarias","municipality":"Arona","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802381","sit":"26339283","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:20:08.000+01:00","start":"2026-12-08T08:20:08.000+01:00","road":"A-388","dir":"negative","pk":[14.202],"a":[37.42058,-5.018455],"geo":{"autonomousCommunity":"Andalucía","municipality":"Écija","province":"Sevilla"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802382","sit":"26339284","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:20:16.000+01:00","start":"2026-12-08T08:20:16.000+01:00","road":"A-480","dir":"negative","pk":[0.786],"a":[36.742695,-6.412508],"geo":{"autonomousCommunity":"Andalucía","municipality":"Chipiona","province":"Cádiz"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802391","sit":"26339293","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:21:08.000+01:00","start":"2026-12-08T08:21:08.000+01:00","road":"A-6","dir":"negative","pk":[395.958],"a":[42.58204,-6.694269],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Camponaraya","province":"León"}}
+{"t":"2026-12-08T07:25:30Z","ev":"change","id":"30801916","sit":"26338832","ver":"2","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-08T07:12:46.000+01:00","start":"2026-12-08T08:22:12.000+01:00","road":"A-30","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[1.0,40.0],"a":[38.967743,-1.818672],"b":[38.67168,-1.667421],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Tobarra","province":"Albacete"}}
+{"t":"2026-12-08T07:25:30Z","ev":"open","id":"30802421","sit":"26339323","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T08:24:14.000+01:00","start":"2026-12-08T08:24:14.000+01:00","road":"AG-64","dir":"negative","pk":[14.938],"a":[43.510956,-8.068371],"geo":{"autonomousCommunity":"Galicia","municipality":"San Sadurniño","province":"A Coruña"}}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30801792"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30801938"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30801952"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802064"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802084"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802109"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802152"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802160"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802192"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802285"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802294"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802304"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802314"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802316"}
+{"t":"2026-12-08T07:25:30Z","ev":"close","id":"30802317"}
