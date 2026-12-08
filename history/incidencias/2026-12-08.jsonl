@@ -751,3 +751,17 @@
 {"t":"2026-12-08T03:37:21Z","ev":"close","id":"30801477"}
 {"t":"2026-12-08T03:37:21Z","ev":"close","id":"30801481"}
 {"t":"2026-12-08T03:37:21Z","ev":"close","id":"30801533"}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801554","sit":"26338495","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-08T04:38:47.000+01:00","start":"2026-12-08T04:38:47.000+01:00","road":"A-62","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[131.0,164.0],"a":[41.613995,-4.793378],"b":[41.443794,-5.090684],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Pollos","province":"Valladolid"}}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801555","sit":"26338496","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-08T04:39:41.000+01:00","start":"2026-12-08T04:37:00.000+01:00","road":"CV-619","dir":"negative","pk":[1.442],"a":[38.873837,-0.379184],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Castelló de Rugat","province":"València/Valencia"}}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801556","sit":"26338497","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-08T04:40:50.000+01:00","start":"2026-12-08T04:40:00.000+01:00","road":"LU-862","dir":"positive","pk":[70.416],"a":[43.72872,-7.68967],"geo":{"autonomousCommunity":"Galicia","municipality":"O Vicedo","province":"Lugo"}}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801558","sit":"26338499","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T04:41:29.000+01:00","start":"2026-12-08T04:41:29.000+01:00","road":"A-431","dir":"positive","pk":[0.001],"a":[37.885105,-4.785998],"geo":{"autonomousCommunity":"Andalucía","municipality":"Córdoba","province":"Córdoba"}}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801561","sit":"26338502","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T04:43:11.000+01:00","start":"2026-12-08T04:43:11.000+01:00","road":"TF-272","dir":"positive","pk":[5.97],"a":[28.446684,-16.35464],"geo":{"autonomousCommunity":"Canarias","municipality":"El Rosario","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-08T03:46:48Z","ev":"open","id":"30801564","sit":"26338505","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T04:45:04.000+01:00","start":"2026-12-08T04:45:04.000+01:00","road":"A-44","dir":"negative","pk":[126.092],"a":[37.184437,-3.696887],"geo":{"autonomousCommunity":"Andalucía","municipality":"Vegas del Genil","province":"Granada"}}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30799632"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30799631"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801498"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801517"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801544"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801546"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801548"}
+{"t":"2026-12-08T03:46:48Z","ev":"close","id":"30801549"}
