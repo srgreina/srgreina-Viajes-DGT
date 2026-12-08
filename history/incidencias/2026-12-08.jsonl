@@ -837,3 +837,13 @@
 {"t":"2026-12-08T04:52:59Z","ev":"close","id":"30801612"}
 {"t":"2026-12-08T04:52:59Z","ev":"close","id":"30801641"}
 {"t":"2026-12-08T04:52:59Z","ev":"close","id":"30801661"}
+{"t":"2026-12-08T05:02:33Z","ev":"open","id":"30789342","sit":"26263695","ver":"24","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-08T06:00:21.000+01:00","start":"2026-12-08T06:00:00.000+01:00","end":"2026-12-08T18:00:00.000+01:00","road":"N-632","dir":"positive","lanes":"rightLane","pk":[43.5,44.5],"a":[43.490715,-5.446874],"b":[43.490856,-5.455945],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Villaviciosa","province":"Asturias"}}
+{"t":"2026-12-08T05:02:33Z","ev":"open","id":"30801692","sit":"26338615","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T05:55:19.000+01:00","start":"2026-12-08T05:55:19.000+01:00","road":"N-301","dir":"positive","pk":[349.283],"a":[38.27037,-1.445952],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Cieza","province":"Murcia"}}
+{"t":"2026-12-08T05:02:33Z","ev":"open","id":"30801697","sit":"26338620","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T05:58:45.000+01:00","start":"2026-12-08T05:58:45.000+01:00","road":"M-506","dir":"negative","pk":[2.305],"a":[40.35114,-3.897106],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Villaviciosa de Odón","province":"Madrid"}}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30789322"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30799666"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30801538"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30801633"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30801654"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30801673"}
+{"t":"2026-12-08T05:02:33Z","ev":"close","id":"30801683"}
