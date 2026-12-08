@@ -785,3 +785,8 @@
 {"t":"2026-12-08T04:05:42Z","ev":"close","id":"30801561"}
 {"t":"2026-12-08T04:05:42Z","ev":"close","id":"30801570"}
 {"t":"2026-12-08T04:05:42Z","ev":"close","id":"30801577"}
+{"t":"2026-12-08T04:15:04Z","ev":"open","id":"30801593","sit":"26338534","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T05:08:29.000+01:00","start":"2026-12-08T05:08:29.000+01:00","road":"AP-7","dir":"negative","pk":[639.645],"a":[38.611866,-0.063372],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Altea","province":"Alacant/Alicante"}}
+{"t":"2026-12-08T04:15:04Z","ev":"change","id":"30800099","sit":"26337032","ver":"6","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-07T22:50:53.000+01:00","start":"2026-12-08T05:13:39.000+01:00","road":"A-3","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[245.0,257.0],"a":[39.533024,-1.533521],"b":[39.52554,-1.413792],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Villargordo del Cabriel","province":"València/Valencia"}}
+{"t":"2026-12-08T04:15:04Z","ev":"close","id":"30801101"}
+{"t":"2026-12-08T04:15:04Z","ev":"close","id":"30801462"}
+{"t":"2026-12-08T04:15:04Z","ev":"close","id":"30801585"}
