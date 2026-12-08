@@ -712,3 +712,14 @@
 {"t":"2026-12-08T02:59:14Z","ev":"close","id":"30801230"}
 {"t":"2026-12-08T02:59:14Z","ev":"close","id":"30801443"}
 {"t":"2026-12-08T02:59:14Z","ev":"close","id":"30801483"}
+{"t":"2026-12-08T03:08:52Z","ev":"open","id":"30801506","sit":"26338448","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T04:02:14.000+01:00","start":"2026-12-08T04:02:14.000+01:00","road":"AP-7","dir":"positive","pk":[734.931],"a":[38.14001,-0.807443],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Catral","province":"Alacant/Alicante"}}
+{"t":"2026-12-08T03:08:52Z","ev":"open","id":"30801510","sit":"26338452","ver":"1","kind":"AbnormalTraffic","types":["accident","slowTraffic"],"status":"active","created":"2026-12-08T04:05:27.000+01:00","start":"2026-12-08T04:05:27.000+01:00","road":"TF-1","dir":"negative","lanes":"allLanesCompleteCarriageway","pk":[44.3],"a":[28.131454,-16.463781],"geo":{"autonomousCommunity":"Canarias","municipality":"Arico","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-08T03:08:52Z","ev":"open","id":"30801511","sit":"26338453","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-08T04:05:32.000+01:00","start":"2026-12-08T04:05:32.000+01:00","road":"OU-0107","dir":"negative","pk":[0.358],"a":[42.27212,-7.646765],"geo":{"autonomousCommunity":"Galicia","municipality":"Maceda","province":"Ourense"}}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801236"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801243"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801260"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801452"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801487"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801497"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801501"}
+{"t":"2026-12-08T03:08:52Z","ev":"close","id":"30801502"}
