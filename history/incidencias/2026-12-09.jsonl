@@ -350,3 +350,17 @@
 {"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823311"}
 {"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823321"}
 {"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823482"}
+{"t":"2026-12-09T02:48:30Z","ev":"open","id":"30823626","sit":"26359094","ver":"4","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T03:40:00.000+01:00","start":"2026-12-09T03:40:00.000+01:00","end":"2026-12-09T15:40:00.000+01:00","road":"AP-66","dir":"negative","lanes":"leftLane","pk":[83.9,82.3],"a":[42.96598,-5.836752],"b":[42.9795,-5.83088],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Lena","province":"Asturias"}}
+{"t":"2026-12-09T02:48:30Z","ev":"open","id":"30823627","sit":"26359095","ver":"12","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T03:40:01.000+01:00","start":"2026-12-09T03:40:00.000+01:00","end":"2026-12-09T15:40:00.000+01:00","road":"AP-66","dir":"negative","lanes":"leftLane","pk":[88.0,83.9],"a":[42.932358,-5.851405],"b":[42.96598,-5.836752],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Lena","province":"Asturias"}}
+{"t":"2026-12-09T02:48:30Z","ev":"open","id":"30823636","sit":"26359655","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-09T03:39:54.000+01:00","start":"2026-12-09T03:39:00.000+01:00","road":"A-6","dir":"positive","pk":[479.0],"a":[42.939907,-7.396115],"geo":{"autonomousCommunity":"Galicia","municipality":"O Corgo","province":"Lugo"}}
+{"t":"2026-12-09T02:48:30Z","ev":"open","id":"30823644","sit":"26359663","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:46:04.000+01:00","start":"2026-12-09T03:46:04.000+01:00","road":"Avda. de la Costa","dir":"negative","pk":[1.146],"a":[36.745655,-2.804648],"geo":{"autonomousCommunity":"Andalucía","municipality":"El Ejido","province":"Almería"}}
+{"t":"2026-12-09T02:48:30Z","ev":"open","id":"30823647","sit":"26359666","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:46:18.000+01:00","start":"2026-12-09T03:46:18.000+01:00","road":"AS-I","dir":"positive","pk":[27.021],"a":[43.46542,-5.685467],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Gijón","province":"Asturias"}}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30822088"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823338"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823339"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823342"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823355"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823381"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823509"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823611"}
+{"t":"2026-12-09T02:48:30Z","ev":"close","id":"30823633"}
