@@ -334,3 +334,14 @@
 {"t":"2026-12-09T02:20:05Z","ev":"close","id":"30823485"}
 {"t":"2026-12-09T02:20:05Z","ev":"close","id":"30823508"}
 {"t":"2026-12-09T02:20:05Z","ev":"close","id":"30823510"}
+{"t":"2026-12-09T02:29:34Z","ev":"change","id":"30823258","sit":"26359372","ver":"2","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-09T01:45:36.000+01:00","start":"2026-12-09T03:23:11.000+01:00","road":"A-62","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[149.0,164.0],"a":[41.510323,-4.957822],"b":[41.443794,-5.090684],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Pollos","province":"Valladolid"}}
+{"t":"2026-12-09T02:29:34Z","ev":"open","id":"30823622","sit":"26359643","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:26:25.000+01:00","start":"2026-12-09T03:26:25.000+01:00","road":"C-352","dir":"positive","pk":[22.347],"a":[41.61273,2.308967],"geo":{"autonomousCommunity":"Cataluña","municipality":"Les Franqueses del Vallès","province":"Barcelona"}}
+{"t":"2026-12-09T02:29:34Z","ev":"open","id":"30695461","sit":"26235503","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T03:27:08.000+01:00","start":"2026-12-09T03:27:00.000+01:00","end":"2026-12-09T06:00:00.000+01:00","road":"SE-30","dir":"negative","lanes":"_extended","pk":[22.4,0.0],"a":[37.41359,-6.005126],"b":[37.40534,-5.94829],"geo":{"autonomousCommunity":"Andalucía","municipality":"Sevilla","province":"Sevilla"}}
+{"t":"2026-12-09T02:29:34Z","ev":"open","id":"30695460","sit":"26235503","ver":"3","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T03:27:15.000+01:00","start":"2026-12-09T03:27:00.000+01:00","end":"2026-12-09T06:00:00.000+01:00","road":"SE-30","dir":"positive","lanes":"_extended","pk":[0.0,22.4],"a":[37.40534,-5.94829],"b":[37.41348,-6.005155],"geo":{"autonomousCommunity":"Andalucía","municipality":"Sevilla","province":"Sevilla"}}
+{"t":"2026-12-09T02:29:34Z","ev":"open","id":"30823624","sit":"26359645","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:28:39.000+01:00","start":"2026-12-09T03:28:39.000+01:00","road":"GC-23","dir":"positive","pk":[2.112],"a":[28.107965,-15.443759],"geo":{"autonomousCommunity":"Canarias","municipality":"Las Palmas de Gran Canaria","province":"Las Palmas"}}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823190"}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823259"}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823262"}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823265"}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823426"}
+{"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823454"}
