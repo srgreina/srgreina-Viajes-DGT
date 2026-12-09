@@ -134,3 +134,29 @@
 {"t":"2026-12-09T00:44:59Z","ev":"close","id":"30823218"}
 {"t":"2026-12-09T00:44:59Z","ev":"close","id":"30823219"}
 {"t":"2026-12-09T00:44:59Z","ev":"close","id":"30823220"}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30703576","sit":"26242849","ver":"4","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T01:49:14.000+01:00","start":"2026-12-09T01:49:00.000+01:00","end":"2026-12-09T04:00:00.000+01:00","road":"A-3","dir":"positive","lanes":"rightLane","pk":[338.0,342.0],"a":[39.473576,-0.573156],"b":[39.472797,-0.527655],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Quart de Poblet","province":"València/Valencia"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823258","sit":"26359372","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-09T01:45:36.000+01:00","start":"2026-12-09T01:45:36.000+01:00","road":"A-62","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[144.0,164.0],"a":[41.532196,-4.905392],"b":[41.443794,-5.090684],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Pollos","province":"Valladolid"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823259","sit":"26359373","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:45:50.000+01:00","start":"2026-12-09T01:45:50.000+01:00","road":"M-406","dir":"negative","pk":[9.213],"a":[40.32082,-3.75126],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Leganés","province":"Madrid"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823262","sit":"26359376","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:46:21.000+01:00","start":"2026-12-09T01:46:21.000+01:00","road":"AP-9","dir":"negative","pk":[74.728],"a":[42.85696,-8.56285],"geo":{"autonomousCommunity":"Galicia","municipality":"Santiago de Compostela","province":"A Coruña"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823265","sit":"26359379","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:47:14.000+01:00","start":"2026-12-09T01:47:14.000+01:00","road":"CV-35","dir":"negative","pk":[5.469],"a":[39.51322,-0.43083],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Paterna","province":"València/Valencia"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823276","sit":"26359390","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:51:20.000+01:00","start":"2026-12-09T01:51:20.000+01:00","road":"CM-4051","dir":"positive","pk":[0.331],"a":[39.94695,-3.50988],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Ocaña","province":"Toledo"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823278","sit":"26359392","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:51:32.000+01:00","start":"2026-12-09T01:51:32.000+01:00","road":"Ma-30","dir":"positive","pk":[0.254],"a":[39.55461,2.70498],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Palma","province":"Illes Balears"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823280","sit":"26359394","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:52:20.000+01:00","start":"2026-12-09T01:52:20.000+01:00","road":"Ma-30","dir":"positive","pk":[0.536],"a":[39.55627,2.70739],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Palma","province":"Illes Balears"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823281","sit":"26359395","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:52:25.000+01:00","start":"2026-12-09T01:52:25.000+01:00","road":"Ma-30","dir":"positive","pk":[0.969],"a":[39.55958,2.71026],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Palma","province":"Illes Balears"}}
+{"t":"2026-12-09T00:54:27Z","ev":"open","id":"30823285","sit":"26359399","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T01:53:19.000+01:00","start":"2026-12-09T01:53:19.000+01:00","road":"Ma-30","dir":"positive","pk":[1.471],"a":[39.56439,2.71122],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Palma","province":"Illes Balears"}}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30819849"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30819851"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30819850"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30822733"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30822734"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30822748"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30822751"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823151"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823152"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823188"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823202"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823222"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823249"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823252"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823255"}
+{"t":"2026-12-09T00:54:27Z","ev":"close","id":"30823256"}
