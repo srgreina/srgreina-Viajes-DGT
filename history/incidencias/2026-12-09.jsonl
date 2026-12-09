@@ -308,3 +308,12 @@
 {"t":"2026-12-09T02:01:12Z","ev":"close","id":"30823378"}
 {"t":"2026-12-09T02:01:12Z","ev":"close","id":"30823473"}
 {"t":"2026-12-09T02:01:12Z","ev":"close","id":"30823475"}
+{"t":"2026-12-09T02:10:39Z","ev":"open","id":"30823503","sit":"26359610","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:04:42.000+01:00","start":"2026-12-09T03:04:42.000+01:00","road":"A-42","dir":"negative","pk":[76.37],"a":[39.8363,-3.97926],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Toledo","province":"Toledo"}}
+{"t":"2026-12-09T02:10:39Z","ev":"open","id":"30823508","sit":"26359614","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:08:03.000+01:00","start":"2026-12-09T03:08:03.000+01:00","road":"M-40","dir":"positive","pk":[13.395],"a":[40.41524,-3.61831],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-09T02:10:39Z","ev":"open","id":"30823509","sit":"26359615","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:08:19.000+01:00","start":"2026-12-09T03:08:19.000+01:00","road":"N-260","dir":"positive","pk":[20.999],"a":[42.348045,3.121006],"geo":{"autonomousCommunity":"Cataluña","municipality":"Llançà","province":"Girona"}}
+{"t":"2026-12-09T02:10:39Z","ev":"open","id":"30823510","sit":"26359616","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:08:22.000+01:00","start":"2026-12-09T03:08:22.000+01:00","road":"Ma-13","dir":"positive","pk":[14.553],"a":[39.65562,2.80251],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Santa María del Camí","province":"Illes Balears"}}
+{"t":"2026-12-09T02:10:39Z","ev":"close","id":"30789154"}
+{"t":"2026-12-09T02:10:39Z","ev":"close","id":"30823362"}
+{"t":"2026-12-09T02:10:39Z","ev":"close","id":"30823419"}
+{"t":"2026-12-09T02:10:39Z","ev":"close","id":"30823440"}
+{"t":"2026-12-09T02:10:39Z","ev":"close","id":"30823450"}
