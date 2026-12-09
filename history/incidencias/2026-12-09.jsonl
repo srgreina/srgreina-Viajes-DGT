@@ -345,3 +345,8 @@
 {"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823265"}
 {"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823426"}
 {"t":"2026-12-09T02:29:34Z","ev":"close","id":"30823454"}
+{"t":"2026-12-09T02:39:00Z","ev":"open","id":"30823456","sit":"26241715","ver":"22","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-09T03:29:33.000+01:00","start":"2026-12-09T03:29:00.000+01:00","end":"2026-12-09T04:00:00.000+01:00","road":"A-92","dir":"negative","lanes":"turningLane","pk":[175.0],"a":[37.12468,-4.310563],"geo":{"autonomousCommunity":"Andalucía","municipality":"Archidona","province":"Málaga"}}
+{"t":"2026-12-09T02:39:00Z","ev":"open","id":"30823633","sit":"26359652","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-09T03:36:03.000+01:00","start":"2026-12-09T03:36:03.000+01:00","road":"A-44","dir":"positive","pk":[55.952],"a":[37.704315,-3.636768],"geo":{"autonomousCommunity":"Andalucía","municipality":"Pegalajar","province":"Jaén"}}
+{"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823311"}
+{"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823321"}
+{"t":"2026-12-09T02:39:00Z","ev":"close","id":"30823482"}
