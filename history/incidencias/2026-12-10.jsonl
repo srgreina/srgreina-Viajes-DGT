@@ -262,3 +262,28 @@
 {"t":"2026-12-10T00:58:47Z","ev":"close","id":"30852211"}
 {"t":"2026-12-10T00:58:47Z","ev":"close","id":"30851799"}
 {"t":"2026-12-10T00:58:47Z","ev":"close","id":"30852214"}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852159","sit":"26359095","ver":"44","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-10T02:00:03.000+01:00","start":"2026-12-10T02:00:00.000+01:00","end":"2026-12-10T14:00:00.000+01:00","road":"AP-66","dir":"positive","lanes":"rightLane","pk":[98.3,101.4],"a":[42.868015,-5.88414],"b":[42.843754,-5.87599],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Los Barrios de Luna","province":"León"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852252","sit":"26385903","ver":"1","kind":"MaintenanceWorks","types":["obstruction","objectOnTheRoad","mobile","snowploughsInUse"],"status":"active","created":"2026-12-10T02:00:55.000+01:00","start":"2026-12-10T02:00:55.000+01:00","road":"A-1","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[17.0,50.4],"a":[40.532257,-3.62057],"b":[40.794876,-3.61776],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Venturada","province":"Madrid"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852255","sit":"26385906","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:02:06.000+01:00","start":"2026-12-10T02:02:06.000+01:00","road":"A-48","dir":"positive","pk":[35.371],"a":[36.25364,-5.991448],"geo":{"autonomousCommunity":"Andalucía","municipality":"Vejer de la Frontera","province":"Cádiz"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852258","sit":"26385909","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:03:01.000+01:00","start":"2026-12-10T02:03:01.000+01:00","road":"N-550","dir":"positive","pk":[8.583],"a":[43.300766,-8.371977],"geo":{"autonomousCommunity":"Galicia","municipality":"Culleredo","province":"A Coruña"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852263","sit":"26385914","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-10T02:04:07.000+01:00","start":"2026-12-10T02:02:00.000+01:00","road":"A-38","dir":"positive","pk":[37.719],"a":[39.00033,-0.19222],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Gandia","province":"València/Valencia"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852270","sit":"26385921","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:05:17.000+01:00","start":"2026-12-10T02:05:17.000+01:00","road":"A-23","dir":"negative","pk":[7.854],"a":[39.7021,-0.34717],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Albalat dels Tarongers","province":"València/Valencia"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852271","sit":"26385922","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:06:10.000+01:00","start":"2026-12-10T02:06:10.000+01:00","road":"A-92","dir":"negative","pk":[111.59],"a":[37.27566,-4.831492],"geo":{"autonomousCommunity":"Andalucía","municipality":"Lora de Estepa","province":"Sevilla"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852272","sit":"26385923","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:06:10.000+01:00","start":"2026-12-10T02:06:10.000+01:00","road":"A-308","dir":"positive","pk":[32.223],"a":[37.359642,-3.281963],"geo":{"autonomousCommunity":"Andalucía","municipality":"Darro","province":"Granada"}}
+{"t":"2026-12-10T01:08:23Z","ev":"open","id":"30852273","sit":"26385924","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-10T02:06:58.000+01:00","start":"2026-12-10T02:06:58.000+01:00","road":"CV-365","dir":"positive","pk":[1.323],"a":[39.50861,-0.43794],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Paterna","province":"València/Valencia"}}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30838253"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30851866"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30851901"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30851908"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30851982"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852028"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852118"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852124"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852137"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852216"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852232"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852235"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852238"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852240"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852241"}
+{"t":"2026-12-10T01:08:23Z","ev":"close","id":"30852242"}
