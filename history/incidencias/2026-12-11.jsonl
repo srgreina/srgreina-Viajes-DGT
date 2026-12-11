@@ -423,3 +423,26 @@
 {"t":"2026-12-11T02:33:36Z","ev":"close","id":"30880681"}
 {"t":"2026-12-11T02:33:36Z","ev":"close","id":"30880682"}
 {"t":"2026-12-11T02:33:36Z","ev":"close","id":"30880683"}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880635","sit":"26359094","ver":"46","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T03:40:02.000+01:00","start":"2026-12-11T03:40:00.000+01:00","end":"2026-12-11T15:40:00.000+01:00","road":"AP-66","dir":"negative","lanes":"leftLane","pk":[83.9,82.3],"a":[42.96598,-5.836752],"b":[42.9795,-5.83088],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Lena","province":"Asturias"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880636","sit":"26359095","ver":"93","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T03:40:04.000+01:00","start":"2026-12-11T03:40:00.000+01:00","end":"2026-12-11T15:40:00.000+01:00","road":"AP-66","dir":"negative","lanes":"leftLane","pk":[88.0,83.9],"a":[42.932358,-5.851405],"b":[42.96598,-5.836752],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Lena","province":"Asturias"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880709","sit":"26411980","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:33:42.000+01:00","start":"2026-12-11T03:33:42.000+01:00","road":"C-32","dir":"positive","pk":[15.529],"a":[41.217648,1.673266],"geo":{"autonomousCommunity":"Cataluña","municipality":"Cubelles","province":"Barcelona"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880710","sit":"26411981","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:34:18.000+01:00","start":"2026-12-11T03:34:18.000+01:00","road":"VS-A-1-D","dir":"positive","pk":[10.633],"a":[40.49465,-3.6689],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880715","sit":"26411986","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:37:17.000+01:00","start":"2026-12-11T03:37:17.000+01:00","road":"LU-540","dir":"positive","pk":[0.931],"a":[43.65502,-7.59799],"geo":{"autonomousCommunity":"Galicia","municipality":"Viveiro","province":"Lugo"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880721","sit":"26411992","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:39:14.000+01:00","start":"2026-12-11T03:39:14.000+01:00","road":"VS-A-2-C","dir":"positive","pk":[12.784],"a":[40.44933,-3.56326],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880723","sit":"26411994","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T03:39:40.000+01:00","start":"2026-12-11T03:39:40.000+01:00","road":"A-2","dir":"negative","lanes":"_extended","pk":[329.4,329.35],"a":[41.664024,-0.798578],"b":[41.66399,-0.799256],"geo":{"autonomousCommunity":"Aragón","municipality":"Zaragoza","province":"Zaragoza"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880726","sit":"26411997","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:41:03.000+01:00","start":"2026-12-11T03:41:03.000+01:00","road":"A-33","dir":"positive","pk":[79.554],"a":[38.735683,-0.925917],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Villena","province":"Alacant/Alicante"}}
+{"t":"2026-12-11T02:43:05Z","ev":"open","id":"30880727","sit":"26411998","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T03:41:14.000+01:00","start":"2026-12-11T03:41:14.000+01:00","road":"A-92","dir":"negative","pk":[235.753],"a":[37.224236,-3.704659],"geo":{"autonomousCommunity":"Andalucía","municipality":"Atarfe","province":"Granada"}}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30869667"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30869665"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30879886"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880405"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880422"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880426"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880590"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880620"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880670"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880699"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880701"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880702"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880704"}
+{"t":"2026-12-11T02:43:05Z","ev":"close","id":"30880707"}
