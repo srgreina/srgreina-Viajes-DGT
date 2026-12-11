@@ -195,3 +195,20 @@
 {"t":"2026-12-11T00:58:10Z","ev":"close","id":"30880373"}
 {"t":"2026-12-11T00:58:10Z","ev":"close","id":"30880399"}
 {"t":"2026-12-11T00:58:10Z","ev":"close","id":"30880402"}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880323","sit":"26359095","ver":"87","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T02:00:02.000+01:00","start":"2026-12-11T02:00:00.000+01:00","end":"2026-12-11T14:00:00.000+01:00","road":"AP-66","dir":"positive","lanes":"rightLane","pk":[98.3,101.4],"a":[42.868015,-5.88414],"b":[42.843754,-5.87599],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Los Barrios de Luna","province":"León"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880437","sit":"26411732","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-11T02:00:12.000+01:00","start":"2026-12-11T01:59:00.000+01:00","road":"A-23","dir":"negative","pk":[0.562],"a":[39.66476,-0.282102],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Sagunt/Sagunto","province":"València/Valencia"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880442","sit":"26411737","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T02:01:14.000+01:00","start":"2026-12-11T02:01:14.000+01:00","road":"M-40","dir":"negative","pk":[4.413],"a":[40.476025,-3.636563],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880451","sit":"26411744","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T02:06:06.000+01:00","start":"2026-12-11T02:06:06.000+01:00","road":"M-206","dir":"negative","pk":[8.877],"a":[40.448353,-3.468908],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Torrejón de Ardoz","province":"Madrid"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880452","sit":"26411745","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T02:06:06.000+01:00","start":"2026-12-11T02:06:06.000+01:00","road":"A-2","dir":"negative","pk":[28.25],"a":[40.48989,-3.39259],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Alcalá de Henares","province":"Madrid"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880453","sit":"26411746","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T02:06:11.000+01:00","start":"2026-12-11T02:06:11.000+01:00","road":"A-3","dir":"negative","pk":[11.425],"a":[40.36988,-3.58923],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-11T01:07:41Z","ev":"open","id":"30880454","sit":"26411747","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T02:06:14.000+01:00","start":"2026-12-11T02:06:14.000+01:00","road":"M-618","dir":"positive","pk":[1.091],"a":[40.657196,-3.758262],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Colmenar Viejo","province":"Madrid"}}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30867501"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30879889"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30879960"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30879967"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880033"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880230"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880386"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880408"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880425"}
+{"t":"2026-12-11T01:07:41Z","ev":"close","id":"30880427"}
