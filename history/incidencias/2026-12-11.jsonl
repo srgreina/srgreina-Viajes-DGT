@@ -561,3 +561,22 @@
 {"t":"2026-12-11T03:40:40Z","ev":"close","id":"30880831"}
 {"t":"2026-12-11T03:40:40Z","ev":"close","id":"30880832"}
 {"t":"2026-12-11T03:40:40Z","ev":"close","id":"30880835"}
+{"t":"2026-12-11T03:50:11Z","ev":"open","id":"30880830","sit":"26410996","ver":"9","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T04:41:06.000+01:00","start":"2026-12-11T04:41:00.000+01:00","end":"2026-12-11T05:30:00.000+01:00","road":"A-5","dir":"negative","lanes":"leftLane","pk":[16.3,15.5],"a":[40.344673,-3.860765],"b":[40.349,-3.853127],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Alcorcón","province":"Madrid"}}
+{"t":"2026-12-11T03:50:11Z","ev":"open","id":"30880872","sit":"26412141","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T04:43:53.000+01:00","start":"2026-12-11T04:43:53.000+01:00","road":"VS-A-3-C","dir":"positive","pk":[7.186],"a":[40.390972,-3.62543],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-11T03:50:11Z","ev":"open","id":"30880878","sit":"26412147","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T04:46:04.000+01:00","start":"2026-12-11T04:46:04.000+01:00","road":"CV-611","dir":"positive","pk":[11.478],"a":[38.88714,-0.42656],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"la Pobla del Duc","province":"València/Valencia"}}
+{"t":"2026-12-11T03:50:11Z","ev":"open","id":"30880880","sit":"26412149","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T04:46:38.000+01:00","start":"2026-12-11T04:46:38.000+01:00","road":"PO-403","dir":"positive","pk":[10.673],"a":[42.172,-8.508509],"geo":{"autonomousCommunity":"Galicia","municipality":"Ponteareas","province":"Pontevedra"}}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30704817"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30858726"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30877706"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30878999"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30879027"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30879970"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30879973"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880001"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880286"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880347"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880626"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880856"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880857"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880859"}
+{"t":"2026-12-11T03:50:11Z","ev":"close","id":"30880862"}
