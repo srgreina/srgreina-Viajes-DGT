@@ -154,3 +154,27 @@
 {"t":"2026-12-11T00:38:54Z","ev":"close","id":"30880306"}
 {"t":"2026-12-11T00:38:54Z","ev":"close","id":"30880307"}
 {"t":"2026-12-11T00:38:54Z","ev":"close","id":"30880319"}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880235","sit":"26359095","ver":"85","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-11T01:40:03.000+01:00","start":"2026-12-11T01:40:00.000+01:00","end":"2026-12-11T13:40:00.000+01:00","road":"AP-66","dir":"positive","lanes":"rightLane","pk":[90.8,92.2],"a":[42.920837,-5.879899],"b":[42.91311,-5.893096],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Sena de Luna","province":"León"}}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880381","sit":"26411369","ver":"2","kind":"GeneralObstruction","types":["roadMaintenance","roadworks","obstructionOnTheRoad"],"status":"active","created":"2026-12-11T01:39:55.000+01:00","start":"2026-12-11T01:39:29.000+01:00","road":"A-7","dir":"positive","lanes":"rightLane","pk":[996.0,1011.0],"a":[36.673492,-4.527598],"b":[36.575047,-4.619561],"geo":{"autonomousCommunity":"Andalucía","municipality":"Mijas","province":"Málaga"}}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880373","sit":"26411670","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T01:39:00.000+01:00","start":"2026-12-11T01:39:00.000+01:00","road":"MU-33","dir":"negative","pk":[2.569],"a":[37.999374,-1.15264],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Murcia","province":"Murcia"}}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880386","sit":"26411682","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T01:41:27.000+01:00","start":"2026-12-11T01:41:27.000+01:00","road":"A-311","dir":"negative","pk":[34.811],"a":[38.02036,-4.052765],"geo":{"autonomousCommunity":"Andalucía","municipality":"Andújar","province":"Jaén"}}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880399","sit":"26411694","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-11T01:46:10.000+01:00","start":"2026-12-11T01:46:10.000+01:00","road":"A-2","dir":"negative","pk":[338.258],"a":[41.62032,-0.71145],"geo":{"autonomousCommunity":"Aragón","municipality":"Alfajarín","province":"Zaragoza"}}
+{"t":"2026-12-11T00:48:35Z","ev":"open","id":"30880402","sit":"26411697","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-11T01:47:48.000+01:00","start":"2026-12-11T01:45:00.000+01:00","road":"A-7","dir":"positive","pk":[553.0],"a":[38.104603,-1.030912],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Santomera","province":"Murcia"}}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30867059"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30852077"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880101"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879669"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879670"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879818"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879835"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879860"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30879979"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880052"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880056"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880173"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880274"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880353"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880360"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880362"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880364"}
+{"t":"2026-12-11T00:48:35Z","ev":"close","id":"30880368"}
