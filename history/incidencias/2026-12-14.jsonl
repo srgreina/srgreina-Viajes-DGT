@@ -364,3 +364,10 @@
 {"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950258"}
 {"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950268"}
 {"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950502"}
+{"t":"2026-12-14T03:44:49Z","ev":"change","id":"30949745","sit":"26477381","ver":"3","kind":"GenericSituationRecord","types":["roadMaintenance","roadworks"],"status":"active","created":"2026-12-14T00:08:30.000+01:00","start":"2026-12-14T00:08:30.000+01:00","road":"A-42","dir":"positive","pk":[60.453,60.748],"a":[39.948677,-3.991496],"b":[39.94596,-3.992724],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Olías del Rey","province":"Toledo"}}
+{"t":"2026-12-14T03:44:49Z","ev":"open","id":"30950549","sit":"26477992","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T04:35:08.000+01:00","start":"2026-12-14T04:35:08.000+01:00","road":"N-525","dir":"positive","pk":[293.652],"a":[42.670097,-8.146533],"geo":{"autonomousCommunity":"Galicia","municipality":"Lalín","province":"Pontevedra"}}
+{"t":"2026-12-14T03:44:49Z","ev":"open","id":"30950553","sit":"26477996","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T04:36:21.000+01:00","start":"2026-12-14T04:36:21.000+01:00","road":"LE-420","dir":"negative","pk":[24.012],"a":[42.511826,-5.891666],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Benavides","province":"León"}}
+{"t":"2026-12-14T03:44:49Z","ev":"open","id":"30950563","sit":"26478006","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-14T04:43:00.000+01:00","start":"2026-12-14T04:43:00.000+01:00","road":"A-66","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[630.0,635.0],"a":[38.865154,-6.364004],"b":[38.821224,-6.370107],"geo":{"autonomousCommunity":"Extremadura","municipality":"Mérida","province":"Badajoz"}}
+{"t":"2026-12-14T03:44:49Z","ev":"close","id":"30948979"}
+{"t":"2026-12-14T03:44:49Z","ev":"close","id":"30950275"}
+{"t":"2026-12-14T03:44:49Z","ev":"close","id":"30950547"}
