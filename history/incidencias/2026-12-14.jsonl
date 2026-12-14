@@ -203,3 +203,15 @@
 {"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950155"}
 {"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950194"}
 {"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950202"}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950219","sit":"26477809","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:22:20.000+01:00","start":"2026-12-14T02:22:20.000+01:00","road":"N-340a","dir":"positive","pk":[566.133],"a":[37.48126,-1.870484],"geo":{"autonomousCommunity":"Andalucía","municipality":"Huércal-Overa","province":"Almería"}}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950221","sit":"26477811","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-14T02:23:56.000+01:00","start":"2026-12-14T02:21:00.000+01:00","road":"A-3","dir":"negative","pk":[327.835],"a":[39.471138,-0.690124],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Chiva","province":"València/Valencia"}}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950226","sit":"26477815","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:27:50.000+01:00","start":"2026-12-14T02:27:50.000+01:00","road":"TF-82","dir":"negative","pk":[30.393],"a":[28.253164,-16.814003],"geo":{"autonomousCommunity":"Canarias","municipality":"Santiago del Teide","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950227","sit":"26477816","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:28:35.000+01:00","start":"2026-12-14T02:28:35.000+01:00","road":"A-386","dir":"negative","pk":[19.098],"a":[37.588158,-4.768824],"geo":{"autonomousCommunity":"Andalucía","municipality":"Montalbán de Córdoba","province":"Córdoba"}}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950228","sit":"26477817","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:29:12.000+01:00","start":"2026-12-14T02:29:12.000+01:00","road":"A-66","dir":"negative","pk":[637.21],"a":[38.80391,-6.382356],"geo":{"autonomousCommunity":"Extremadura","municipality":"Torremejía","province":"Badajoz"}}
+{"t":"2026-12-14T01:30:55Z","ev":"open","id":"30950229","sit":"26477818","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:29:14.000+01:00","start":"2026-12-14T02:29:14.000+01:00","road":"A-4","dir":"negative","pk":[369.49],"a":[37.95949,-4.463327],"geo":{"autonomousCommunity":"Andalucía","municipality":"Pedro Abad","province":"Córdoba"}}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30949973"}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30950168"}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30950197"}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30950199"}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30950208"}
+{"t":"2026-12-14T01:30:55Z","ev":"close","id":"30950215"}
