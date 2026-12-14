@@ -298,3 +298,11 @@
 {"t":"2026-12-14T02:37:46Z","ev":"close","id":"30950309"}
 {"t":"2026-12-14T02:37:46Z","ev":"close","id":"30950452"}
 {"t":"2026-12-14T02:37:46Z","ev":"close","id":"30950456"}
+{"t":"2026-12-14T02:47:18Z","ev":"open","id":"30950475","sit":"26477929","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T03:36:57.000+01:00","start":"2026-12-14T03:36:57.000+01:00","road":"AS-382","dir":"negative","pk":[3.194],"a":[43.31521,-5.567435],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Bimenes","province":"Asturias"}}
+{"t":"2026-12-14T02:47:18Z","ev":"open","id":"30950476","sit":"26477930","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T03:38:12.000+01:00","start":"2026-12-14T03:38:12.000+01:00","road":"A-317","dir":"negative","pk":[11.117],"a":[38.25126,-2.724139],"geo":{"autonomousCommunity":"Andalucía","municipality":"Segura de la Sierra","province":"Jaén"}}
+{"t":"2026-12-14T02:47:18Z","ev":"open","id":"30950481","sit":"26477935","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T03:41:16.000+01:00","start":"2026-12-14T03:41:16.000+01:00","road":"PO-403","dir":"negative","pk":[10.675],"a":[42.17239,-8.507805],"geo":{"autonomousCommunity":"Galicia","municipality":"Ponteareas","province":"Pontevedra"}}
+{"t":"2026-12-14T02:47:18Z","ev":"open","id":"30892933","sit":"26422898","ver":"10","kind":"GeneralObstruction","types":["roadMaintenance","roadworks","obstructionOnTheRoad"],"status":"active","created":"2026-12-14T03:42:57.000+01:00","start":"2026-12-14T03:42:00.000+01:00","end":"2026-12-14T06:00:00.000+01:00","road":"MU-33","dir":"positive","lanes":"rightLane","pk":[0.0,12.0],"a":[38.01315,-1.16771],"b":[37.925217,-1.157161],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Murcia","province":"Murcia"}}
+{"t":"2026-12-14T02:47:18Z","ev":"close","id":"30893115"}
+{"t":"2026-12-14T02:47:18Z","ev":"close","id":"30940005"}
+{"t":"2026-12-14T02:47:18Z","ev":"close","id":"30950272"}
+{"t":"2026-12-14T02:47:18Z","ev":"close","id":"30950467"}
