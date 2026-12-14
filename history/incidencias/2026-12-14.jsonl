@@ -195,3 +195,11 @@
 {"t":"2026-12-14T01:11:54Z","ev":"close","id":"30950185"}
 {"t":"2026-12-14T01:11:54Z","ev":"close","id":"30950187"}
 {"t":"2026-12-14T01:11:54Z","ev":"close","id":"30950188"}
+{"t":"2026-12-14T01:21:25Z","ev":"open","id":"30950208","sit":"26477799","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:13:50.000+01:00","start":"2026-12-14T02:13:50.000+01:00","road":"N-332","dir":"positive","pk":[101.561],"a":[38.31278,-0.516727],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Alacant/Alicante","province":"Alacant/Alicante"}}
+{"t":"2026-12-14T01:21:25Z","ev":"open","id":"30950212","sit":"26477803","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:15:28.000+01:00","start":"2026-12-14T02:15:28.000+01:00","road":"AP-7","dir":"positive","pk":[254.374],"a":[41.125473,1.15245],"geo":{"autonomousCommunity":"Cataluña","municipality":"Reus","province":"Tarragona"}}
+{"t":"2026-12-14T01:21:25Z","ev":"open","id":"30950215","sit":"26477805","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:19:25.000+01:00","start":"2026-12-14T02:19:25.000+01:00","road":"N-340","dir":"negative","pk":[327.048],"a":[36.746384,-3.58343],"geo":{"autonomousCommunity":"Andalucía","municipality":"Salobreña","province":"Granada"}}
+{"t":"2026-12-14T01:21:25Z","ev":"close","id":"30949915"}
+{"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950085"}
+{"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950155"}
+{"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950194"}
+{"t":"2026-12-14T01:21:25Z","ev":"close","id":"30950202"}
