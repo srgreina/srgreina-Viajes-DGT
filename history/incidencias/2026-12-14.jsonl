@@ -371,3 +371,14 @@
 {"t":"2026-12-14T03:44:49Z","ev":"close","id":"30948979"}
 {"t":"2026-12-14T03:44:49Z","ev":"close","id":"30950275"}
 {"t":"2026-12-14T03:44:49Z","ev":"close","id":"30950547"}
+{"t":"2026-12-14T03:54:23Z","ev":"change","id":"30949745","sit":"26477381","ver":"5","kind":"GenericSituationRecord","types":["roadMaintenance","roadworks"],"status":"active","created":"2026-12-14T00:08:30.000+01:00","start":"2026-12-14T00:08:30.000+01:00","road":"A-42","dir":"negative","pk":[61.008,60.746],"a":[39.943783,-3.994424],"b":[39.94597,-3.992709],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Olías del Rey","province":"Toledo"}}
+{"t":"2026-12-14T03:54:23Z","ev":"change","id":"30950453","sit":"26477905","ver":"5","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-14T03:24:47.000+01:00","start":"2026-12-14T04:45:20.000+01:00","road":"A-4","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[17.0,20.0],"a":[40.2748,-3.690846],"b":[40.247967,-3.690026],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Pinto","province":"Madrid"}}
+{"t":"2026-12-14T03:54:23Z","ev":"open","id":"30950566","sit":"26477905","ver":"6","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-14T04:46:05.000+01:00","start":"2026-12-14T04:45:55.000+01:00","road":"A-4","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[35.0,40.0],"a":[40.117195,-3.653004],"b":[40.079742,-3.638074],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Seseña","province":"Toledo"}}
+{"t":"2026-12-14T03:54:23Z","ev":"open","id":"30950574","sit":"26478016","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T04:51:28.000+01:00","start":"2026-12-14T04:51:28.000+01:00","road":"N-344a","dir":"negative","pk":[2.7],"a":[36.840763,-2.424201],"geo":{"autonomousCommunity":"Andalucía","municipality":"Almería","province":"Almería"}}
+{"t":"2026-12-14T03:54:23Z","ev":"open","id":"30950578","sit":"26478020","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleOnFire"],"status":"active","created":"2026-12-14T04:53:35.000+01:00","start":"2026-12-14T04:45:00.000+01:00","road":"RM-2","dir":"negative","pk":[30.015],"a":[37.725792,-1.118516],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Cartagena","province":"Murcia"}}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30897373"}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30949642"}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30950241"}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30950303"}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30950525"}
+{"t":"2026-12-14T03:54:23Z","ev":"close","id":"30950549"}
