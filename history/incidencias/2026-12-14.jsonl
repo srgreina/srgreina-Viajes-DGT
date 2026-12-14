@@ -249,3 +249,9 @@
 {"t":"2026-12-14T01:59:30Z","ev":"close","id":"30950081"}
 {"t":"2026-12-14T01:59:30Z","ev":"close","id":"30950195"}
 {"t":"2026-12-14T01:59:30Z","ev":"close","id":"30950260"}
+{"t":"2026-12-14T02:09:00Z","ev":"open","id":"30950280","sit":"26477867","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T02:58:55.000+01:00","start":"2026-12-14T02:58:55.000+01:00","road":"PO-340","dir":"positive","pk":[21.168],"a":[42.115025,-8.808762],"geo":{"autonomousCommunity":"Galicia","municipality":"Nigrán","province":"Pontevedra"}}
+{"t":"2026-12-14T02:09:00Z","ev":"open","id":"30950290","sit":"26477876","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T03:06:14.000+01:00","start":"2026-12-14T03:06:14.000+01:00","road":"A-52","dir":"negative","pk":[303.341],"a":[42.164116,-8.596249],"geo":{"autonomousCommunity":"Galicia","municipality":"O Porriño","province":"Pontevedra"}}
+{"t":"2026-12-14T02:09:00Z","ev":"close","id":"30950171"}
+{"t":"2026-12-14T02:09:00Z","ev":"close","id":"30950196"}
+{"t":"2026-12-14T02:09:00Z","ev":"close","id":"30950264"}
+{"t":"2026-12-14T02:09:00Z","ev":"close","id":"30950279"}
