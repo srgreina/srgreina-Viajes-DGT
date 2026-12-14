@@ -350,3 +350,17 @@
 {"t":"2026-12-14T03:25:44Z","ev":"close","id":"30949860"}
 {"t":"2026-12-14T03:25:44Z","ev":"close","id":"30949996"}
 {"t":"2026-12-14T03:25:44Z","ev":"close","id":"30950510"}
+{"t":"2026-12-14T03:35:20Z","ev":"open","id":"30949986","sit":"26477560","ver":"4","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-14T04:26:25.000+01:00","start":"2026-12-14T04:26:00.000+01:00","end":"2026-12-14T06:00:00.000+01:00","road":"A-3","dir":"positive","lanes":"rightLane","pk":[4.0,4.8],"a":[40.40559,-3.65675],"b":[40.401005,-3.649881],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-14T03:35:20Z","ev":"open","id":"30950538","sit":"26477981","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T04:26:20.000+01:00","start":"2026-12-14T04:26:20.000+01:00","road":"A-30","dir":"negative","pk":[163.314],"a":[37.823917,-1.094317],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Murcia","province":"Murcia"}}
+{"t":"2026-12-14T03:35:20Z","ev":"open","id":"30950547","sit":"26477990","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-14T04:33:21.000+01:00","start":"2026-12-14T04:33:21.000+01:00","road":"N-122","dir":"negative","pk":[469.919],"a":[41.54097,-5.860242],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Zamora","province":"Zamora"}}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950527"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950039"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950008"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950040"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950038"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950006"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950007"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950256"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950258"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950268"}
+{"t":"2026-12-14T03:35:20Z","ev":"close","id":"30950502"}
