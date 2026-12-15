@@ -363,3 +363,14 @@
 {"t":"2026-12-15T02:07:58Z","ev":"close","id":"30985902"}
 {"t":"2026-12-15T02:07:58Z","ev":"close","id":"30985970"}
 {"t":"2026-12-15T02:07:58Z","ev":"close","id":"30985972"}
+{"t":"2026-12-15T02:17:29Z","ev":"open","id":"30985937","sit":"26477364","ver":"59","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-15T03:10:01.000+01:00","start":"2026-12-15T03:10:00.000+01:00","end":"2026-12-15T15:10:00.000+01:00","road":"AP-66","dir":"negative","lanes":"leftLane","pk":[102.8,99.3],"a":[42.83221,-5.874126],"b":[42.862476,-5.874368],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Los Barrios de Luna","province":"León"}}
+{"t":"2026-12-15T02:17:29Z","ev":"open","id":"30985998","sit":"26510911","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-15T03:08:46.000+01:00","start":"2026-12-15T03:08:46.000+01:00","road":"LE-20","dir":"negative","pk":[147.33],"a":[42.59852,-5.55101],"geo":{"autonomousCommunity":"Castilla y León","municipality":"León","province":"León"}}
+{"t":"2026-12-15T02:17:29Z","ev":"open","id":"30986003","sit":"26510914","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-15T03:12:35.000+01:00","start":"2026-12-15T03:12:35.000+01:00","road":"A-2228","dir":"negative","pk":[23.881],"a":[36.390724,-5.761275],"geo":{"autonomousCommunity":"Andalucía","municipality":"Alcalá de los Gazules","province":"Cádiz"}}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30970590"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30976807"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30981919"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30985784"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30985822"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30985834"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30985832"}
+{"t":"2026-12-15T02:17:29Z","ev":"close","id":"30985995"}
