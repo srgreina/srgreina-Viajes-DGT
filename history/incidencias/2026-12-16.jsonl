@@ -735,3 +735,31 @@
 {"t":"2026-12-16T04:20:43Z","ev":"close","id":"31020157"}
 {"t":"2026-12-16T04:20:43Z","ev":"close","id":"31020160"}
 {"t":"2026-12-16T04:20:43Z","ev":"close","id":"31020161"}
+{"t":"2026-12-16T04:30:12Z","ev":"open","id":"31020232","sit":"26542963","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-16T05:23:42.000+01:00","start":"2026-12-16T05:23:16.000+01:00","road":"A-4","dir":"negative","lanes":"_extended","pk":[16.156],"a":[40.28269,-3.69084],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Getafe","province":"Madrid"}}
+{"t":"2026-12-16T04:30:12Z","ev":"open","id":"31020246","sit":"26543009","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:27:13.000+01:00","start":"2026-12-16T05:27:13.000+01:00","road":"M-40","dir":"negative","pk":[23.323],"a":[40.3636,-3.70194],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-16T04:30:12Z","ev":"open","id":"31020250","sit":"26541306","ver":"5","kind":"PoorEnvironmentConditions","types":["poorEnvironment","strongWinds","badWeather"],"status":"active","created":"2026-12-16T05:27:33.000+01:00","start":"2026-12-16T05:27:33.000+01:00","road":"A-8","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[536.0,552.0],"a":[43.454296,-7.322006],"b":[43.377575,-7.423702],"geo":{"autonomousCommunity":"Galicia","municipality":"Abadín","province":"Lugo"}}
+{"t":"2026-12-16T04:30:12Z","ev":"open","id":"31020252","sit":"26543013","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:27:55.000+01:00","start":"2026-12-16T05:27:55.000+01:00","road":"A-5","dir":"negative","pk":[30.877],"a":[40.28225,-4.00351],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Navalcarnero","province":"Madrid"}}
+{"t":"2026-12-16T04:30:12Z","ev":"open","id":"31020258","sit":"26543019","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:29:50.000+01:00","start":"2026-12-16T05:29:50.000+01:00","road":"AP-7","dir":"negative","pk":[146.095],"a":[41.517433,2.149059],"geo":{"autonomousCommunity":"Cataluña","municipality":"Barberà del Vallès","province":"Barcelona"}}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"30605993"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"30605997"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"30605996"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31005577"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31016898"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31017777"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019892"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019891"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31018413"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31018960"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019561"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019562"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019694"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019956"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019964"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31019983"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020034"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020110"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020168"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020179"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020193"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"30987244"}
+{"t":"2026-12-16T04:30:12Z","ev":"close","id":"31020196"}
