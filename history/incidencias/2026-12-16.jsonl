@@ -699,3 +699,21 @@
 {"t":"2026-12-16T04:01:35Z","ev":"close","id":"31020033"}
 {"t":"2026-12-16T04:01:35Z","ev":"close","id":"31020072"}
 {"t":"2026-12-16T04:01:35Z","ev":"close","id":"31020097"}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020144","sit":"26542939","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-16T05:00:57.000+01:00","start":"2026-12-16T04:59:00.000+01:00","road":"AP-7","dir":"positive","pk":[361.989],"a":[40.42914,0.385071],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Benicarló","province":"Castelló/Castellón"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020147","sit":"26542942","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-16T05:03:25.000+01:00","start":"2026-12-16T05:00:00.000+01:00","road":"EN-A-7-C-S336-A-3-D","dir":"positive","pk":[0.708],"a":[39.47582,-0.549102],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Riba-roja de Túria","province":"València/Valencia"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020148","sit":"26542943","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:04:12.000+01:00","start":"2026-12-16T05:04:12.000+01:00","road":"A-5","dir":"negative","pk":[55.747],"a":[40.13436,-4.203],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Santa Cruz del Retamar","province":"Toledo"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020150","sit":"26542945","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:04:36.000+01:00","start":"2026-12-16T05:04:36.000+01:00","road":"VS-A-66-D","dir":"positive","pk":[241.712],"a":[41.79841,-5.7552],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Granja de Moreruela","province":"Zamora"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020157","sit":"26542952","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:07:14.000+01:00","start":"2026-12-16T05:07:14.000+01:00","road":"CM-4017","dir":"negative","pk":[23.256],"a":[39.559032,-3.939629],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Marjaliza","province":"Toledo"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020160","sit":"26542955","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:07:34.000+01:00","start":"2026-12-16T05:07:34.000+01:00","road":"CV-375","dir":"positive","pk":[5.308],"a":[39.589836,-0.560712],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"la Pobla de Vallbona","province":"València/Valencia"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020161","sit":"26542956","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-16T05:08:04.000+01:00","start":"2026-12-16T05:08:04.000+01:00","road":"A-6","dir":"negative","pk":[36.026],"a":[40.61267,-3.97953],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Galapagar","province":"Madrid"}}
+{"t":"2026-12-16T04:11:04Z","ev":"open","id":"31020167","sit":"26542962","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-16T05:09:39.000+01:00","start":"2026-12-16T05:09:39.000+01:00","road":"A-7","dir":"positive","lanes":"_extended","pk":[335.0],"a":[39.481693,-0.545782],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Riba-roja de Túria","province":"València/Valencia"}}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"30897554"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"30998408"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019711"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31017359"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019326"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019340"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019344"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019374"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019920"}
+{"t":"2026-12-16T04:11:04Z","ev":"close","id":"31019925"}
