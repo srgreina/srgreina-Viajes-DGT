@@ -132,3 +132,22 @@
 {"t":"2026-12-17T00:36:52Z","ev":"close","id":"31053702"}
 {"t":"2026-12-17T00:36:52Z","ev":"close","id":"31053703"}
 {"t":"2026-12-17T00:36:52Z","ev":"close","id":"31053704"}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053741","sit":"26574649","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-17T01:37:07.000+01:00","start":"2026-12-17T01:37:00.000+01:00","road":"N-550","dir":"positive","pk":[124.919],"a":[42.4125,-8.638909],"geo":{"autonomousCommunity":"Galicia","municipality":"Pontevedra","province":"Pontevedra"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053742","sit":"26574650","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T01:37:30.000+01:00","start":"2026-12-17T01:37:30.000+01:00","road":"CA-9207","dir":"positive","pk":[2.392],"a":[36.205143,-5.492957],"geo":{"autonomousCommunity":"Andalucía","municipality":"Los Barrios","province":"Cádiz"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053754","sit":"26574661","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T01:42:49.000+01:00","start":"2026-12-17T01:42:49.000+01:00","road":"N-344","dir":"negative","pk":[9.311],"a":[38.052837,-1.23273],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Alguazas","province":"Murcia"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053760","sit":"26574667","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["environmentalObstruction","flooding","roadClosed"],"status":"active","created":"2026-12-17T01:43:59.000+01:00","start":"2026-12-17T01:43:59.000+01:00","road":"A-8061","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[6.0],"a":[37.357834,-6.324524],"geo":{"autonomousCommunity":"Andalucía","municipality":"Carrión de los Céspedes","province":"Sevilla"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053764","sit":"26574671","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T01:44:33.000+01:00","start":"2026-12-17T01:44:33.000+01:00","road":"C-31LE","dir":"positive","pk":[214.083],"a":[41.45866,2.25235],"geo":{"autonomousCommunity":"Cataluña","municipality":"Badalona","province":"Barcelona"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053765","sit":"26574672","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T01:44:57.000+01:00","start":"2026-12-17T01:44:57.000+01:00","road":"A-3","dir":"negative","pk":[21.892],"a":[40.31426,-3.4979],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Arganda del Rey","province":"Madrid"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053766","sit":"26574673","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T01:45:14.000+01:00","start":"2026-12-17T01:45:14.000+01:00","road":"N-232","dir":"positive","pk":[335.803],"a":[42.16594,-1.75161],"geo":{"autonomousCommunity":"Rioja, La","municipality":"Alfaro","province":"La Rioja"}}
+{"t":"2026-12-17T00:46:29Z","ev":"open","id":"31053767","sit":"26574651","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2026-12-17T01:45:14.000+01:00","start":"2026-12-17T01:44:58.000+01:00","road":"A-6","dir":"positive","lanes":"rightLane","pk":[15.81],"a":[40.478867,-3.846354],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Las Rozas de Madrid","province":"Madrid"}}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"30653515"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"30653511"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053285"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053306"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053337"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053665"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053686"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053693"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053705"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053732"}
+{"t":"2026-12-17T00:46:29Z","ev":"close","id":"31053734"}
