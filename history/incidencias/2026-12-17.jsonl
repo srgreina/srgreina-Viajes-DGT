@@ -465,3 +465,20 @@
 {"t":"2026-12-17T03:30:42Z","ev":"close","id":"31054185"}
 {"t":"2026-12-17T03:30:42Z","ev":"close","id":"31054195"}
 {"t":"2026-12-17T03:30:42Z","ev":"close","id":"31054196"}
+{"t":"2026-12-17T03:40:16Z","ev":"open","id":"31054231","sit":"26575047","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2026-12-17T04:32:34.000+01:00","start":"2026-12-17T04:32:34.000+01:00","road":"A-381","dir":"positive","lanes":"rightLane","pk":[60.5],"a":[36.34198,-5.620775],"geo":{"autonomousCommunity":"Andalucía","municipality":"Alcalá de los Gazules","province":"Cádiz"}}
+{"t":"2026-12-17T03:40:16Z","ev":"open","id":"31054233","sit":"26575049","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","narrowLanes"],"status":"active","created":"2026-12-17T04:33:29.000+01:00","start":"2026-12-17T04:33:29.000+01:00","road":"A-3","dir":"negative","pk":[341.57],"a":[39.471493,-0.532193],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Riba-roja de Túria","province":"València/Valencia"}}
+{"t":"2026-12-17T03:40:16Z","ev":"open","id":"31054236","sit":"26575052","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:37:33.000+01:00","start":"2026-12-17T04:37:33.000+01:00","road":"V-31R","dir":"negative","pk":[1.423],"a":[39.36325,-0.441],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Picassent","province":"València/Valencia"}}
+{"t":"2026-12-17T03:40:16Z","ev":"open","id":"31054239","sit":"26575055","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:38:32.000+01:00","start":"2026-12-17T04:38:32.000+01:00","road":"H-31","dir":"positive","pk":[84.149],"a":[37.27852,-6.920644],"geo":{"autonomousCommunity":"Andalucía","municipality":"Huelva","province":"Huelva"}}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"30897281"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31051158"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053382"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053939"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053727"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053918"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053921"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31053944"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054042"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054051"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054215"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054220"}
+{"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054221"}
