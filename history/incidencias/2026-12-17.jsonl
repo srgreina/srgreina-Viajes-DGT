@@ -482,3 +482,16 @@
 {"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054215"}
 {"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054220"}
 {"t":"2026-12-17T03:40:16Z","ev":"close","id":"31054221"}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054241","sit":"26575057","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:41:11.000+01:00","start":"2026-12-17T04:41:11.000+01:00","road":"A-21","dir":"negative","pk":[31.5],"a":[42.660713,-1.375197],"geo":{"autonomousCommunity":"Navarra, Comunidad Foral de","municipality":"Urraul Bajo","province":"Navarra"}}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054248","sit":"26575064","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:45:56.000+01:00","start":"2026-12-17T04:45:56.000+01:00","road":"PO-403","dir":"negative","pk":[10.626],"a":[42.17168,-8.508313],"geo":{"autonomousCommunity":"Galicia","municipality":"Ponteareas","province":"Pontevedra"}}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054251","sit":"26575067","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:46:29.000+01:00","start":"2026-12-17T04:46:29.000+01:00","road":"CA-5203","dir":"positive","pk":[1.889],"a":[36.24705,-5.96255],"geo":{"autonomousCommunity":"Andalucía","municipality":"Vejer de la Frontera","province":"Cádiz"}}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054252","sit":"26575068","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:46:36.000+01:00","start":"2026-12-17T04:46:36.000+01:00","road":"CV-368","dir":"positive","pk":[0.57],"a":[39.51594,-0.45786],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Paterna","province":"València/Valencia"}}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054254","sit":"26575070","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-17T04:47:01.000+01:00","start":"2026-12-17T04:47:01.000+01:00","road":"TF-342","dir":"negative","pk":[12.701],"a":[28.37426,-16.65152],"geo":{"autonomousCommunity":"Canarias","municipality":"La Guancha","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-17T03:49:46Z","ev":"open","id":"31054256","sit":"26575072","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-17T04:47:19.000+01:00","start":"2026-12-17T04:47:19.000+01:00","road":"A-6","dir":"positive","lanes":"rightLane","pk":[4.8],"a":[40.44277,-3.730908],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31052812"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31053938"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31053949"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31054173"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31054222"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31054236"}
+{"t":"2026-12-17T03:49:46Z","ev":"close","id":"31054239"}
