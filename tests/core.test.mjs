@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 const html = readFileSync(new URL('../docs/index.html', import.meta.url), 'utf8');
 const core = html.slice(html.indexOf('// <core>'), html.indexOf('// </core>'));
 const api = new Function(
-  `${core}; return { buildRoute, nearest, nearestLine, collectHits, describe, fmtDur, fmtKm, fmtPk, samplePoints, pickHour, weatherAt, weatherAlerts, buildWeatherHits, weatherSummary, pointInRing, buildAvisoHits, avisoSummary, calidadResumen, collectCharge, collectRisk, simplifyLine, nextDeparture, corridorsExport, fmtDays, driveStep, driveSpeech, dueRefresh, routeStretches, pkRefs, stretchSenses, travelSign, dirHideableInc, isOpposite, splitBySense, senseSummary };`,
+  `${core}; return { buildRoute, nearest, nearestLine, collectHits, describe, fmtDur, fmtKm, fmtPk, samplePoints, pickHour, weatherAt, weatherAlerts, buildWeatherHits, weatherSummary, pointInRing, buildAvisoHits, avisoSummary, calidadResumen, collectCharge, collectRisk, simplifyLine, nextDeparture, fmtDays, driveStep, driveSpeech, dueRefresh, routeStretches, pkRefs, stretchSenses, travelSign, dirHideableInc, isOpposite, splitBySense, senseSummary };`,
 )();
 
 // Ruta recta de oeste a este por Málaga: lon -4.50 -> -4.40 a lat 36.70 (~8,9 km), 10 tramos.
@@ -328,11 +328,7 @@ test('nextDeparture: días ISO, hora local y margen de 15 min', () => {
   assert.equal(api.nextDeparture({ d: [1], h: 'xx' }, lun), null);
 });
 
-test('corridorsExport y fmtDays', () => {
-  const c = { n: 'A → B', d: [1, 2], h: '07:30', l: [[1, 2], [3, 4]], dur: 3600.4, dist: 8900.6, o: { name: 'secreto' }, dd: { name: 'secreto' } };
-  const out = JSON.parse(api.corridorsExport([c]));
-  assert.deepEqual(out, { v: 1, corredores: [{ n: 'A → B', d: [1, 2], h: '07:30', l: [[1, 2], [3, 4]], dur: 3600, dist: 8901 }] });
-  assert.ok(!JSON.stringify(out).includes('secreto')); // no se exportan los nombres de los lugares
+test('fmtDays', () => {
   assert.equal(api.fmtDays([5, 4, 3, 2, 1]), 'L-V');
   assert.equal(api.fmtDays([1, 2, 3, 4, 5, 6, 7]), 'todos los días');
   assert.equal(api.fmtDays([6, 1]), 'L S');

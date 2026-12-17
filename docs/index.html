@@ -193,7 +193,6 @@ h2.sec { margin: 6px 0 8px; font: 700 17px var(--font); letter-spacing: -.015em;
 #corSave { margin: 8px 0 0; padding: 0; border-top: 1px solid var(--linea); }
 #corSave summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font: 600 14.5px var(--font); color: var(--primary); }
 #corSave > div { padding-bottom: 10px; }
-#corNote textarea { width: 100%; min-height: 90px; font: 12px monospace; }
 
 #vozWrap { margin-right: 10px; font: 500 12.5px var(--font); color: var(--text); }
 #voz { margin-left: 4px; padding: 4px 6px; border: 1px solid var(--suave); border-radius: 8px; background: var(--papel); color: var(--text); font: inherit; }
@@ -242,8 +241,6 @@ h2.sec { margin: 6px 0 8px; font: 700 17px var(--font); letter-spacing: -.015em;
       <section id="cor" hidden>
         <h2 class="sec">Mis corredores</h2>
         <ul class="corlist" id="corList"></ul>
-        <button type="button" id="corCopy">Copiar para avisos al móvil</button>
-        <p class="note" id="corNote"></p>
       </section>
 
       <form id="f" autocomplete="off">
@@ -632,7 +629,7 @@ function collectRisk(routeWide, doc, maxDist = 400) {
   return hits.sort((a, b) => a.s - b.s);
 }
 
-// ---- corredores guardados (avisos al móvil desde el servidor, ver collector/corredores.py)
+// ---- corredores: trayectos habituales guardados en el móvil (nombre, días y hora de salida)
 // Reduce la ruta [[lat, lon], ...] a <= maxPts puntos con Douglas-Peucker (iterativo, tolerancia creciente).
 function simplifyLine(ll, maxPts = 250) {
   const round = (p) => [Math.round(p[0] * 1e5) / 1e5, Math.round(p[1] * 1e5) / 1e5];
@@ -684,14 +681,6 @@ function nextDeparture(c, nowMs) {
     if (c.d.includes(iso) && d.getTime() >= nowMs - 15 * 60000) return d.getTime();
   }
   return null;
-}
-
-// JSON para el secreto CORREDORES del repo: solo lo que necesita el servidor.
-function corridorsExport(list) {
-  return JSON.stringify({
-    v: 1,
-    corredores: list.map((c) => ({ n: c.n, d: c.d, h: c.h, l: c.l, dur: Math.round(c.dur), dist: Math.round(c.dist) })),
-  });
 }
 
 function fmtDays(d) {
@@ -1910,7 +1899,7 @@ async function calculate(ev) {
   } catch (e) { setStatus(e.message, true); } finally { go.disabled = false; }
 }
 
-// ---- corredores (localStorage; el servidor los recibe por el secreto CORREDORES, nunca por el repo)
+// ---- corredores (solo en este móvil, localStorage)
 const corLoad = () => { try { return JSON.parse(storeGet('corridors') || '[]'); } catch (e) { return []; } };
 const corStore = (list) => storeSet('corridors', JSON.stringify(list));
 
@@ -1972,19 +1961,6 @@ function initCorridors() {
     $('dep').value = dt.toISOString().slice(0, 16);
     state.showCor = false;
     calculate({ preventDefault() {} });
-  });
-  $('corCopy').addEventListener('click', async () => {
-    const text = corridorsExport(corLoad());
-    const note = $('corNote');
-    try {
-      await navigator.clipboard.writeText(text);
-      note.textContent = 'Copiado. Pégalo en GitHub → Settings → Secrets and variables → Actions → secreto CORREDORES.';
-    } catch (e) {
-      note.innerHTML = 'No pude copiar solo: selecciona todo el texto, cópialo y pégalo en el secreto CORREDORES.<textarea readonly></textarea>';
-      const ta = note.querySelector('textarea');
-      ta.value = text;
-      ta.select();
-    }
   });
   renderCorridors();
 }
@@ -2053,7 +2029,7 @@ function clearRoute() {
 }
 
 // ---- modo conducción (voz del navegador + GPS; la lógica de qué decir está en <core>)
-const VERSION = 'v30'; // mantener igual que CACHE en sw.js (lo vigila tests/core.test.mjs)
+const VERSION = 'v31'; // mantener igual que CACHE en sw.js (lo vigila tests/core.test.mjs)
 const drive = { on: false, watch: null, wake: null, said: new Set(), off: false, nativeId: null,
   // conducción libre
   track: [], loc: null, hint: null, matchOk: 0, matchAt: 0, matching: false, index: null, items: [], freeAt: 0, freeLoading: false,

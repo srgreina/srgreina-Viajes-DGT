@@ -2,8 +2,8 @@
 
   python collector/limpieza.py --history data/history [--keep-days 8]
 
-- incidencias/ y paneles/ (un fichero por día UTC): se borran los de más de KEEP_DAYS días. Con 8 queda siempre la
-  semana completa que lee el resumen semanal.
+- incidencias/ y paneles/ (un fichero por día UTC): se borran los de más de KEEP_DAYS días. Con 8 queda siempre una
+  semana completa de histórico.
 - incidencias/: además solo se borra un día si riesgo.py ya lo ha procesado (día <= `through` de riesgo_estado.json);
   si el estado no existe o va por detrás, se conserva.
 - runs/ (un fichero por mes): se conservan el mes actual y el anterior (calidad.py solo lee las últimas 24 h).
