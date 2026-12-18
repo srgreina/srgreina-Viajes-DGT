@@ -394,3 +394,18 @@
 {"t":"2026-12-18T02:17:26Z","ev":"close","id":"31083257"}
 {"t":"2026-12-18T02:17:26Z","ev":"close","id":"31083258"}
 {"t":"2026-12-18T02:17:26Z","ev":"close","id":"31081338"}
+{"t":"2026-12-18T02:27:45Z","ev":"open","id":"31083295","sit":"26602337","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-18T03:19:15.000+01:00","start":"2026-12-18T03:19:15.000+01:00","road":"CV-743","dir":"negative","pk":[0.72],"a":[38.72117,0.112673],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Teulada","province":"Alacant/Alicante"}}
+{"t":"2026-12-18T02:27:45Z","ev":"open","id":"31083297","sit":"26602339","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-18T03:19:51.000+01:00","start":"2026-12-18T03:19:51.000+01:00","road":"Ma-1C","dir":"positive","pk":[8.022],"a":[39.540577,2.58334],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Calvià","province":"Illes Balears"}}
+{"t":"2026-12-18T02:27:45Z","ev":"open","id":"31083271","sit":"26575341","ver":"17","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-18T03:22:43.000+01:00","start":"2026-12-18T03:22:00.000+01:00","end":"2026-12-18T06:00:00.000+01:00","road":"A-77","dir":"positive","lanes":"_extended","pk":[3.5],"a":[38.399017,-0.548736],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Sant Vicent del Raspeig/San Vicente del Raspeig","province":"Alacant/Alicante"}}
+{"t":"2026-12-18T02:27:45Z","ev":"open","id":"31083305","sit":"26602347","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-18T03:25:41.000+01:00","start":"2026-12-18T03:25:41.000+01:00","road":"N-150","dir":"negative","pk":[10.486],"a":[41.5534,2.062176],"geo":{"autonomousCommunity":"Cataluña","municipality":"Terrassa","province":"Barcelona"}}
+{"t":"2026-12-18T02:27:45Z","ev":"open","id":"31083307","sit":"26602349","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-18T03:26:33.000+01:00","start":"2026-12-18T03:26:33.000+01:00","road":"A-31","dir":"negative","pk":[32.592],"a":[39.24026,-2.198242],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"La Roda","province":"Albacete"}}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31082485"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31082645"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31082668"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31082864"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083151"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083240"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083241"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083244"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083270"}
+{"t":"2026-12-18T02:27:45Z","ev":"close","id":"31083286"}
