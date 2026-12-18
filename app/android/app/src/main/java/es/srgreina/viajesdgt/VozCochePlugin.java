@@ -2,6 +2,10 @@ package es.srgreina.viajesdgt;
 
 import android.Manifest;
 import android.app.UiModeManager;
+import android.bluetooth.BluetoothAdapter;
+import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothManager;
+import android.content.SharedPreferences;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.media.AudioAttributes;
@@ -15,6 +19,7 @@ import android.os.Looper;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 
+import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
@@ -105,7 +110,59 @@ public class VozCochePlugin extends Plugin {
         JSObject r = new JSObject();
         r.put("hfp", hasScoDevice());
         r.put("car", inCarMode());
+        SharedPreferences p = prefs();
+        r.put("carOffer", true); // esta APK sabe ofrecer la conducción libre al conectar el coche
+        r.put("carAddr", p.getString(CocheReceiver.KEY_ADDR, ""));
+        r.put("carName", p.getString(CocheReceiver.KEY_NAME, ""));
         call.resolve(r);
+    }
+
+    // ---- aviso al conectar el coche (ver CocheReceiver) ------------------------------------------
+
+    private SharedPreferences prefs() { return getContext().getSharedPreferences(CocheReceiver.PREFS, Context.MODE_PRIVATE); }
+
+    /** Dispositivos Bluetooth emparejados: [{name, address}]. En Android 12+ necesita «Dispositivos cercanos». */
+    @PluginMethod
+    public void bondedDevices(PluginCall call) {
+        JSArray list = new JSArray();
+        try {
+            BluetoothManager bm = (BluetoothManager) getContext().getSystemService(Context.BLUETOOTH_SERVICE);
+            BluetoothAdapter ad = bm != null ? bm.getAdapter() : null;
+            if (ad != null) for (BluetoothDevice d : ad.getBondedDevices()) {
+                JSObject o = new JSObject();
+                o.put("name", d.getName() != null ? d.getName() : d.getAddress());
+                o.put("address", d.getAddress());
+                list.put(o);
+            }
+        } catch (SecurityException e) { call.reject("Falta el permiso de Dispositivos cercanos"); return; }
+        JSObject r = new JSObject();
+        r.put("devices", list);
+        call.resolve(r);
+    }
+
+    /** Coche elegido ({address, name}); address vacío lo desactiva. */
+    @PluginMethod
+    public void setCar(PluginCall call) {
+        prefs().edit().putString(CocheReceiver.KEY_ADDR, call.getString("address", ""))
+            .putString(CocheReceiver.KEY_NAME, call.getString("name", "")).apply();
+        call.resolve();
+    }
+
+    /** ¿Se abrió la app desde «¿Activar conducción libre?» hace menos de 2 min? Se consume al leerlo. */
+    @PluginMethod
+    public void pendingStart(PluginCall call) {
+        long t = prefs().getLong(CocheReceiver.KEY_PENDING, 0);
+        prefs().edit().remove(CocheReceiver.KEY_PENDING).apply();
+        JSObject r = new JSObject();
+        r.put("start", t > 0 && System.currentTimeMillis() - t < 120000);
+        call.resolve(r);
+    }
+
+    /** Prueba: muestra ya la notificación del coche. */
+    @PluginMethod
+    public void testCarOffer(PluginCall call) {
+        CocheReceiver.offer(getContext(), prefs().getString(CocheReceiver.KEY_NAME, "el coche"));
+        call.resolve();
     }
 
     // ---------------------------------------------------------------------------------------------

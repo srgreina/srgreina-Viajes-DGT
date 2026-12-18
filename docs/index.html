@@ -194,6 +194,8 @@ h2.sec { margin: 6px 0 8px; font: 700 17px var(--font); letter-spacing: -.015em;
 #corSave summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font: 600 14.5px var(--font); color: var(--primary); }
 #corSave > div { padding-bottom: 10px; }
 
+#carWrap { display: block; margin-top: 8px; font: 500 12.5px var(--font); color: var(--text); }
+#car { margin-left: 4px; max-width: 100%; padding: 4px 6px; border: 1px solid var(--suave); border-radius: 8px; background: var(--papel); color: var(--text); font: inherit; }
 #vozWrap { margin-right: 10px; font: 500 12.5px var(--font); color: var(--text); }
 #voz { margin-left: 4px; padding: 4px 6px; border: 1px solid var(--suave); border-radius: 8px; background: var(--papel); color: var(--text); font: inherit; }
 #tripBtn, #testVoice { margin-right: 10px; padding: 6px 12px; min-height: 0; border: 1px solid var(--suave); border-radius: 16px; background: transparent; color: var(--text); font: 500 12.5px var(--font); cursor: pointer; }
@@ -286,7 +288,7 @@ h2.sec { margin: 6px 0 8px; font: 700 17px var(--font); letter-spacing: -.015em;
       <div id="layers"></div>
 
       <ol id="list"></ol>
-      <p class="note" id="ver"><button type="button" id="testVoice" hidden>Probar voz y GPS</button> <button type="button" id="tripBtn" hidden>Copiar trayecto</button> <label id="vozWrap" hidden>Voz por <select id="voz"></select></label> <span id="verTxt"></span></p>
+      <p class="note" id="ver"><button type="button" id="testVoice" hidden>Probar voz y GPS</button> <button type="button" id="tripBtn" hidden>Copiar trayecto</button> <label id="vozWrap" hidden>Voz por <select id="voz"></select></label> <label id="carWrap" hidden>Al conectar el coche, ofrecer conducción libre: <select id="car"></select></label> <span id="verTxt"></span></p>
       <p class="note">Datos de la DGT (NAP, CC-BY), AEMET y Open-Meteo. Mapa © OpenStreetMap. La duración es sin tráfico. Incidencias y paneles muestran el estado actual, no una previsión.</p>
     </div>
   </section>
@@ -2029,7 +2031,7 @@ function clearRoute() {
 }
 
 // ---- modo conducción (voz del navegador + GPS; la lógica de qué decir está en <core>)
-const VERSION = 'v31'; // mantener igual que CACHE en sw.js (lo vigila tests/core.test.mjs)
+const VERSION = 'v32'; // mantener igual que CACHE en sw.js (lo vigila tests/core.test.mjs)
 const drive = { on: false, watch: null, wake: null, said: new Set(), off: false, nativeId: null,
   // conducción libre
   track: [], loc: null, hint: null, matchOk: 0, matchAt: 0, matching: false, index: null, items: [], freeAt: 0, freeLoading: false,
@@ -2307,6 +2309,55 @@ async function testVoice() {
     if (done) bg.removeWatcher({ id }).catch(() => {});
   } catch (e) { end('No se pudo probar el GPS', true); }
 }
+// ---- aviso «¿Activar conducción libre?» al conectar el Bluetooth del coche (APK; desactivado por defecto)
+async function carInit() {
+  const vc = NATIVE && plug('VozCoche');
+  if (!vc) return;
+  let st = null;
+  try { st = await vc.status(); } catch (e) { st = null; }
+  if (!st || !st.carOffer) return; // APK anterior: no sabe hacerlo
+  const sel = $('car');
+  $('carWrap').hidden = false;
+  const PICK = '__elegir';
+  const fill = (devs) => {
+    const list = [...devs];
+    if (st.carAddr && !list.some((d) => d.address === st.carAddr)) list.unshift({ address: st.carAddr, name: st.carName || st.carAddr });
+    sel.innerHTML = '<option value="">No</option>' + list.map((d) => `<option value="${esc(d.address)}">${esc(d.name)}</option>`).join('')
+      + (devs.length ? '' : `<option value="${PICK}">Elegir el coche…</option>`);
+    sel.value = st.carAddr || '';
+  };
+  const load = async (ask) => {
+    try {
+      if (ask) await vc.requestPermissions();
+      const r = await vc.bondedDevices();
+      fill(r.devices || []);
+      return true;
+    } catch (e) { fill([]); return false; }
+  };
+  fill([]);
+  // con el permiso ya concedido se cargan los emparejados sin preguntar nada
+  try { const pm = await vc.checkPermissions(); if (pm && pm.bt === 'granted') await load(false); } catch (e) { /* sin checkPermissions */ }
+  sel.addEventListener('change', async () => {
+    if (sel.value === PICK) {
+      const ok = await load(true);
+      setStatus(ok ? 'Elige ahora tu coche en la lista' : 'Para elegir el coche, permite «Dispositivos cercanos» a la app', !ok);
+      return;
+    }
+    st.carAddr = sel.value;
+    st.carName = sel.value ? sel.selectedOptions[0].textContent : '';
+    try { await vc.setCar({ address: st.carAddr, name: st.carName }); } catch (e) { setStatus('No se pudo guardar el coche', true); return; }
+    if (!st.carAddr) return setStatus('Aviso al conectar el coche desactivado');
+    const ln = plug('LocalNotifications');
+    if (ln) { try { await ln.requestPermissions(); } catch (e) { /* sin permiso de notificaciones no saldrá el aviso */ } }
+    setStatus(`Listo: al conectar «${st.carName}» te preguntaré si activar la conducción libre`);
+  });
+}
+// La app se abrió desde «¿Activar conducción libre?»: se arranca sola
+async function carPending() {
+  const vc = NATIVE && plug('VozCoche');
+  if (!vc || drive.on) return;
+  try { const r = await vc.pendingStart(); if (r && r.start) driveStart(); } catch (e) { /* APK anterior */ }
+}
 function driveStart() {
   if (NATIVE) return driveStartNative();
   if (!navigator.geolocation) return setStatus('Este navegador no da la ubicación', true);
@@ -2368,7 +2419,9 @@ function initSheet() {
   $('voz').innerHTML = Object.entries(VOICE_MODES).map(([k, t]) => `<option value="${k}">${esc(t)}</option>`).join('');
   $('voz').value = voiceMode();
   $('voz').addEventListener('change', () => storeSet('voz', $('voz').value));
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { drive.wake = null; driveWake(); autoRefresh(); } });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { drive.wake = null; driveWake(); autoRefresh(); carPending(); } });
+  carInit();
+  carPending();
   setInterval(autoRefresh, 30000);
   const sh = $('sheet');
   const grip = $('grip');
