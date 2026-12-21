@@ -9458,3 +9458,125 @@
 {"t":"2026-12-21T13:57:32Z","ev":"close","id":"31167691"}
 {"t":"2026-12-21T13:57:32Z","ev":"close","id":"31167705"}
 {"t":"2026-12-21T13:57:32Z","ev":"close","id":"31167709"}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31096052","sit":"25961672","ver":"918","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-21T15:02:01.000+01:00","start":"2026-12-21T15:02:00.000+01:00","end":"2026-12-21T19:00:00.000+01:00","road":"AP-9","dir":"positive","lanes":"_extended","pk":[41.4],"a":[43.08221,-8.356618],"geo":{"autonomousCommunity":"Galicia","municipality":"Ordes","province":"A Coruña"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167871","sit":"26477364","ver":"270","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadMaintenance","roadworks","laneClosures"],"status":"active","created":"2026-12-21T15:00:01.000+01:00","start":"2026-12-21T15:00:00.000+01:00","end":"2026-12-22T03:00:00.000+01:00","road":"AP-66","dir":"positive","lanes":"rightLane","pk":[120.0,121.0],"a":[42.725235,-5.788758],"b":[42.7173,-5.794471],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Rioseco de Tapia","province":"León"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167960","sit":"26683221","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:57:28.000+01:00","start":"2026-12-21T14:57:28.000+01:00","road":"LU-540","dir":"negative","pk":[1.68],"a":[43.6492,-7.60143],"geo":{"autonomousCommunity":"Galicia","municipality":"Viveiro","province":"Lugo"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167961","sit":"26683222","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:57:40.000+01:00","start":"2026-12-21T14:57:40.000+01:00","road":"AS-395","dir":"positive","pk":[0.289],"a":[43.507675,-5.749258],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Gijón","province":"Asturias"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167963","sit":"26683224","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:57:56.000+01:00","start":"2026-12-21T14:57:56.000+01:00","road":"AP-9F","dir":"positive","pk":[29.994],"a":[43.48289,-8.157079],"geo":{"autonomousCommunity":"Galicia","municipality":"Fene","province":"A Coruña"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167964","sit":"26683225","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-21T14:58:05.000+01:00","start":"2026-12-21T14:58:00.000+01:00","road":"PO-531","dir":"positive","pk":[1.471],"a":[42.443504,-8.648892],"geo":{"autonomousCommunity":"Galicia","municipality":"Pontevedra","province":"Pontevedra"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167965","sit":"26683226","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-21T14:58:10.000+01:00","start":"2026-12-21T14:55:00.000+01:00","road":"N-332","dir":"positive","pk":[223.971],"a":[38.97474,-0.197159],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Gandia","province":"València/Valencia"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167968","sit":"26683229","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:58:17.000+01:00","start":"2026-12-21T14:58:17.000+01:00","road":"A-4","dir":"positive","pk":[464.235],"a":[37.522854,-5.191545],"geo":{"autonomousCommunity":"Andalucía","municipality":"La Luisiana","province":"Sevilla"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167980","sit":"26683241","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:59:03.000+01:00","start":"2026-12-21T14:59:03.000+01:00","road":"AL-3307","dir":"negative","pk":[9.197],"a":[36.773563,-2.725145],"geo":{"autonomousCommunity":"Andalucía","municipality":"El Ejido","province":"Almería"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167984","sit":"26683243","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:59:15.000+01:00","start":"2026-12-21T14:59:15.000+01:00","road":"A-7176","dir":"positive","pk":[0.526],"a":[36.50316,-4.936895],"geo":{"autonomousCommunity":"Andalucía","municipality":"Marbella","province":"Málaga"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167985","sit":"26683244","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:59:16.000+01:00","start":"2026-12-21T14:59:16.000+01:00","road":"AP-7","dir":"negative","pk":[590.347],"a":[38.907703,-0.128428],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Oliva","province":"València/Valencia"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31167999","sit":"26683258","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:59:37.000+01:00","start":"2026-12-21T14:59:37.000+01:00","road":"M-23","dir":"positive","pk":[0.499],"a":[40.417583,-3.654829],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168002","sit":"26683261","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T14:59:57.000+01:00","start":"2026-12-21T14:59:57.000+01:00","road":"HI-55","dir":"positive","pk":[0.156],"a":[27.753454,-18.017279],"geo":{"autonomousCommunity":"Canarias","municipality":"Frontera","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168004","sit":"26683263","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:00:12.000+01:00","start":"2026-12-21T15:00:12.000+01:00","road":"A-7","dir":"negative","pk":[1023.864],"a":[36.504982,-4.680546],"geo":{"autonomousCommunity":"Andalucía","municipality":"Mijas","province":"Málaga"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168005","sit":"26683264","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:00:15.000+01:00","start":"2026-12-21T15:00:15.000+01:00","road":"A-62","dir":"negative","pk":[112.012],"a":[41.743187,-4.659973],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Cabezón de Pisuerga","province":"Valladolid"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168015","sit":"26683274","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:00:40.000+01:00","start":"2026-12-21T15:00:40.000+01:00","road":"AP-7","dir":"positive","pk":[63.045],"a":[41.969246,2.778336],"geo":{"autonomousCommunity":"Cataluña","municipality":"Salt","province":"Girona"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168016","sit":"26683275","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:00:41.000+01:00","start":"2026-12-21T15:00:41.000+01:00","road":"A-7","dir":"positive","pk":[1158.421],"a":[41.126907,1.20012],"geo":{"autonomousCommunity":"Cataluña","municipality":"Tarragona","province":"Tarragona"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168018","sit":"26683277","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:03.000+01:00","start":"2026-12-21T15:01:03.000+01:00","road":"N-331","dir":"positive","pk":[45.682],"a":[37.573788,-4.655942],"geo":{"autonomousCommunity":"Andalucía","municipality":"Montilla","province":"Córdoba"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168021","sit":"26683280","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:12.000+01:00","start":"2026-12-21T15:01:12.000+01:00","road":"AP-7","dir":"positive","pk":[451.212],"a":[39.838737,-0.130698],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Nules","province":"Castelló/Castellón"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168030","sit":"26683289","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:31.000+01:00","start":"2026-12-21T15:01:31.000+01:00","road":"BV-3002","dir":"positive","pk":[6.149],"a":[41.840633,1.665534],"geo":{"autonomousCommunity":"Cataluña","municipality":"Sant Mateu de Bages","province":"Barcelona"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168031","sit":"26683290","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:35.000+01:00","start":"2026-12-21T15:01:35.000+01:00","road":"CV-909","dir":"negative","pk":[3.464],"a":[38.170555,-0.840651],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"San Isidro","province":"Alacant/Alicante"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168032","sit":"26683291","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:37.000+01:00","start":"2026-12-21T15:01:37.000+01:00","road":"A-336","dir":"positive","pk":[10.866],"a":[37.28081,-3.878565],"geo":{"autonomousCommunity":"Andalucía","municipality":"Íllora","province":"Granada"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168036","sit":"26683295","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:56.000+01:00","start":"2026-12-21T15:01:56.000+01:00","road":"A-6","dir":"negative","pk":[592.786],"a":[43.30591,-8.47199],"geo":{"autonomousCommunity":"Galicia","municipality":"Arteixo","province":"A Coruña"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168037","sit":"26683296","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:01:56.000+01:00","start":"2026-12-21T15:01:56.000+01:00","road":"N-340","dir":"negative","pk":[798.273],"a":[38.72285,-0.453267],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Cocentaina","province":"Alacant/Alicante"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168038","sit":"26683297","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:02:15.000+01:00","start":"2026-12-21T15:02:15.000+01:00","road":"Me-10","dir":"positive","pk":[1.677],"a":[39.84385,4.240763],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Sant Lluís","province":"Illes Balears"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168039","sit":"26683298","ver":"1","kind":"GenericSituationRecord","types":["accident"],"status":"active","created":"2026-12-21T15:02:17.000+01:00","start":"2026-12-21T14:59:00.000+01:00","road":"CV-18","dir":"positive","pk":[0.049],"a":[39.964424,-0.054637],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Castelló de la Plana","province":"Castelló/Castellón"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168051","sit":"26683310","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:02:37.000+01:00","start":"2026-12-21T15:02:37.000+01:00","road":"CU-V-9144","dir":"negative","pk":[0.772],"a":[40.07689,-2.129775],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Cuenca","province":"Cuenca"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168052","sit":"26683311","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:02:42.000+01:00","start":"2026-12-21T15:02:42.000+01:00","road":"GC-3","dir":"positive","pk":[9.562],"a":[28.096615,-15.46372],"geo":{"autonomousCommunity":"Canarias","municipality":"Las Palmas de Gran Canaria","province":"Las Palmas"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168059","sit":"26683317","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:03:09.000+01:00","start":"2026-12-21T15:03:09.000+01:00","road":"GC-1","dir":"negative","pk":[30.989],"a":[27.824219,-15.4564],"geo":{"autonomousCommunity":"Canarias","municipality":"San Bartolomé de Tirajana","province":"Las Palmas"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168070","sit":"26683328","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:03:48.000+01:00","start":"2026-12-21T15:03:48.000+01:00","road":"A-7","dir":"positive","pk":[1071.21],"a":[36.4331,-5.17263],"geo":{"autonomousCommunity":"Andalucía","municipality":"Estepona","province":"Málaga"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168072","sit":"26683330","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-21T15:04:07.000+01:00","start":"2026-12-21T15:04:00.000+01:00","road":"EP-6514","dir":"positive","pk":[1.363],"a":[42.699753,-8.286791],"geo":{"autonomousCommunity":"Galicia","municipality":"Silleda","province":"Pontevedra"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168088","sit":"26683346","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:10.000+01:00","start":"2026-12-21T15:05:10.000+01:00","road":"Ma-2114","dir":"negative","pk":[0.4],"a":[39.74131,2.890972],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Selva","province":"Illes Balears"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168101","sit":"26683359","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:24.000+01:00","start":"2026-12-21T15:05:24.000+01:00","road":"TF-326","dir":"negative","pk":[0.04],"a":[28.376923,-16.571478],"geo":{"autonomousCommunity":"Canarias","municipality":"Los Realejos","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168102","sit":"26683360","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:24.000+01:00","start":"2026-12-21T15:05:24.000+01:00","road":"TF-152","dir":"positive","pk":[0.732],"a":[28.48991,-16.335651],"geo":{"autonomousCommunity":"Canarias","municipality":"San Cristóbal de La Laguna","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168103","sit":"26683361","ver":"1","kind":"AbnormalTraffic","types":["abnormalTraffic","slowTraffic"],"status":"active","created":"2026-12-21T15:05:40.000+01:00","start":"2026-12-21T15:05:40.000+01:00","road":"A-68","dir":"positive","lanes":"allLanesCompleteCarriageway","pk":[232.0,233.25],"a":[41.61626,-0.841182],"b":[41.625713,-0.848919],"geo":{"autonomousCommunity":"Aragón","municipality":"Zaragoza","province":"Zaragoza"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168104","sit":"26683362","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:41.000+01:00","start":"2026-12-21T15:05:41.000+01:00","road":"GR-3304","dir":"negative","pk":[3.077],"a":[37.152725,-3.668626],"geo":{"autonomousCommunity":"Andalucía","municipality":"Cúllar Vega","province":"Granada"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168106","sit":"26683364","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:48.000+01:00","start":"2026-12-21T15:05:48.000+01:00","road":"N-340","dir":"positive","pk":[311.656],"a":[36.73769,-3.711836],"geo":{"autonomousCommunity":"Andalucía","municipality":"Almuñécar","province":"Granada"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168107","sit":"26683365","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:51.000+01:00","start":"2026-12-21T15:05:51.000+01:00","road":"M-40","dir":"positive","pk":[42.522],"a":[40.44177,-3.831133],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Pozuelo de Alarcón","province":"Madrid"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168108","sit":"26683366","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:51.000+01:00","start":"2026-12-21T15:05:51.000+01:00","road":"M-503","dir":"positive","pk":[20.447],"a":[40.46815,-3.966017],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Villanueva del Pardillo","province":"Madrid"}}
+{"t":"2026-12-21T14:07:32Z","ev":"open","id":"31168109","sit":"26683367","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-21T15:05:52.000+01:00","start":"2026-12-21T15:05:51.000+01:00","road":"A-3","dir":"positive","pk":[254.199],"a":[39.526573,-1.445471],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Villargordo del Cabriel","province":"València/Valencia"}}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"29209027"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31093117"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31093241"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31093649"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31094783"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31162744"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153506"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153522"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153809"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153778"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153794"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31153889"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31154099"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31154805"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31154779"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31155227"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31159131"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31156072"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31156154"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31156136"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31156079"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31156115"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31157545"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31163406"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165310"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165653"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165656"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165701"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165713"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165811"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165837"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165839"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31165879"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166453"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166525"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166733"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166739"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166831"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166835"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166896"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166936"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31166998"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167017"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167084"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167103"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167215"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167225"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167232"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167251"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167252"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167277"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167279"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167281"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167287"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167305"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167326"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167333"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167336"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167338"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167360"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167384"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167385"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167420"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167524"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167546"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167608"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167645"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167706"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167712"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167743"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167762"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167809"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167812"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167831"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167841"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167843"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167740"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167901"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167919"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167921"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167939"}
+{"t":"2026-12-21T14:07:32Z","ev":"close","id":"31167940"}
