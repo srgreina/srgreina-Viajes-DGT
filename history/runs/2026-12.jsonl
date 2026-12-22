@@ -6262,3 +6262,5 @@
 {"t":"2026-12-22T17:08:39Z","feed":"paneles","bytes":4113258,"ms":10331,"ok":true,"published":"2026-12-22T09:08:40.000+01:00","lag_s":32399,"count":1168,"opens":169,"changes":906,"closes":110}
 {"t":"2026-12-22T17:49:21Z","feed":"incidencias","ok":false,"err":"fallo al descargar https://nap.dgt.es/datex2/v3/dgt/SituationPublication/datex2_v37.xml: HTTP Error 502: Bad Gateway"}
 {"t":"2026-12-22T17:49:21Z","feed":"paneles","bytes":3904825,"ms":388,"ok":true,"published":"2026-12-22T14:46:07.000+01:00","lag_s":14594,"count":1109,"opens":110,"changes":906,"closes":169}
+{"t":"2026-12-22T18:09:12Z","feed":"incidencias","bytes":4991008,"ms":213,"ok":true,"published":"2026-12-22T19:07:53.936+01:00","lag_s":78,"count":1200,"opens":562,"changes":6,"closes":552}
+{"t":"2026-12-22T18:09:12Z","feed":"paneles","bytes":1347,"ms":482,"ok":true,"published":"2026-12-22T14:46:07.000+01:00","lag_s":15785,"count":0,"opens":0,"changes":0,"closes":1109}
