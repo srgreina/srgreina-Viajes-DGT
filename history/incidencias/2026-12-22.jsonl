@@ -436,3 +436,19 @@
 {"t":"2026-12-22T02:58:29Z","ev":"close","id":"31180245"}
 {"t":"2026-12-22T02:58:29Z","ev":"close","id":"31180258"}
 {"t":"2026-12-22T02:58:29Z","ev":"close","id":"31180269"}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180322","sit":"26695299","ver":"1","kind":"NonWeatherRelatedRoadConditions","types":["poorEnvironment","rain","slipperyRoad"],"status":"active","created":"2026-12-22T04:00:00.000+01:00","start":"2026-12-22T04:00:00.000+01:00","road":"A-3","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[55.0,49.0],"a":[40.14818,-3.224358],"b":[40.168045,-3.287089],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Villarejo de Salvanés","province":"Madrid"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180323","sit":"26695300","ver":"1","kind":"GenericSituationRecord","types":["obstruction","objectOnTheRoad"],"status":"active","created":"2026-12-22T04:00:12.000+01:00","start":"2026-12-22T03:59:00.000+01:00","road":"A-7","dir":"negative","pk":[633.017],"a":[37.695766,-1.703084],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Lorca","province":"Murcia"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180331","sit":"26695308","ver":"1","kind":"PoorEnvironmentConditions","types":["poorEnvironment","fog","visibilityReduced"],"status":"active","created":"2026-12-22T04:04:07.000+01:00","start":"2026-12-22T04:04:07.000+01:00","road":"A-5","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[219.0,220.0],"a":[39.687656,-5.717023],"b":[39.683754,-5.726224],"geo":{"autonomousCommunity":"Extremadura","municipality":"Jaraicejo","province":"Cáceres"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180333","sit":"26695310","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-22T04:04:49.000+01:00","start":"2026-12-22T04:04:49.000+01:00","road":"N-6","dir":"positive","pk":[106.001],"a":[40.915775,-4.588247],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Sanchidrián","province":"Ávila"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180334","sit":"26695311","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-22T04:06:16.000+01:00","start":"2026-12-22T04:06:16.000+01:00","road":"A-2","dir":"negative","pk":[173.632],"a":[41.24354,-2.226479],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Arcos de Jalón","province":"Soria"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180336","sit":"26695313","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-22T04:06:35.000+01:00","start":"2026-12-22T04:06:35.000+01:00","road":"Ma-3030","dir":"negative","pk":[3.084],"a":[39.63974,2.76974],"geo":{"autonomousCommunity":"Balears, Illes","municipality":"Santa María del Camí","province":"Illes Balears"}}
+{"t":"2026-12-22T03:08:04Z","ev":"open","id":"31180338","sit":"26695315","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-22T04:07:30.000+01:00","start":"2026-12-22T04:07:30.000+01:00","road":"GC-1","dir":"negative","pk":[46.341],"a":[27.771507,-15.588169],"geo":{"autonomousCommunity":"Canarias","municipality":"San Bartolomé de Tirajana","province":"Las Palmas"}}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31167871"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31178973"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31179125"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180121"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180128"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180307"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180312"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180314"}
+{"t":"2026-12-22T03:08:04Z","ev":"close","id":"31180317"}
