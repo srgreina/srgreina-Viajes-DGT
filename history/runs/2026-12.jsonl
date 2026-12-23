@@ -6508,3 +6508,5 @@
 {"t":"2026-12-23T13:49:47Z","feed":"paneles","ok":false,"err":"fallo al descargar https://nap.dgt.es/datex2/v3/dgt/VmsPublication/datex2_v37.xml: HTTP Error 504: Gateway Time-out"}
 {"t":"2026-12-23T13:59:56Z","feed":"incidencias","bytes":5236153,"ms":66,"ok":true,"published":"2026-12-23T13:26:14.599+01:00","lag_s":5622,"count":1279,"opens":159,"changes":3,"closes":145}
 {"t":"2026-12-23T13:59:56Z","feed":"paneles","bytes":1347,"ms":36,"ok":true,"published":"2026-12-22T14:46:07.000+01:00","lag_s":87229,"count":0,"opens":0,"changes":0,"closes":0}
+{"t":"2026-12-23T14:09:35Z","feed":"incidencias","bytes":5175066,"ms":10265,"ok":true,"published":"2026-12-23T13:33:14.602+01:00","lag_s":5781,"count":1262,"opens":196,"changes":4,"closes":213}
+{"t":"2026-12-23T14:09:35Z","feed":"paneles","ok":false,"err":"fallo al descargar https://nap.dgt.es/datex2/v3/dgt/VmsPublication/datex2_v37.xml: HTTP Error 504: Gateway Time-out"}
