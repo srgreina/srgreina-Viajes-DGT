@@ -699,3 +699,18 @@
 {"t":"2026-12-23T03:33:53Z","ev":"close","id":"31224264"}
 {"t":"2026-12-23T03:33:53Z","ev":"close","id":"31224265"}
 {"t":"2026-12-23T03:33:53Z","ev":"close","id":"31224266"}
+{"t":"2026-12-23T03:43:34Z","ev":"open","id":"31224309","sit":"26738679","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-23T04:36:09.000+01:00","start":"2026-12-23T04:36:09.000+01:00","road":"N-301","dir":"positive","pk":[69.204],"a":[39.935955,-3.432424],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Ocaña","province":"Toledo"}}
+{"t":"2026-12-23T03:43:34Z","ev":"open","id":"31224311","sit":"26738681","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-23T04:37:44.000+01:00","start":"2026-12-23T04:37:44.000+01:00","road":"TF-342","dir":"negative","pk":[12.62],"a":[28.37422,-16.65068],"geo":{"autonomousCommunity":"Canarias","municipality":"La Guancha","province":"Santa Cruz de Tenerife"}}
+{"t":"2026-12-23T03:43:34Z","ev":"open","id":"31224316","sit":"26738686","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-23T04:39:47.000+01:00","start":"2026-12-23T04:39:47.000+01:00","road":"M-50","dir":"negative","pk":[4.775],"a":[40.54424,-3.54965],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Paracuellos de Jarama","province":"Madrid"}}
+{"t":"2026-12-23T03:43:34Z","ev":"open","id":"31224317","sit":"26738687","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-23T04:40:17.000+01:00","start":"2026-12-23T04:40:17.000+01:00","road":"M-50","dir":"positive","pk":[57.211],"a":[40.31236,-3.80183],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Leganés","province":"Madrid"}}
+{"t":"2026-12-23T03:43:34Z","ev":"open","id":"31224319","sit":"26738689","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2026-12-23T04:40:59.000+01:00","start":"2026-12-23T04:40:59.000+01:00","road":"A-120","dir":"positive","lanes":"leftLane","pk":[2.5,2.55],"a":[41.63873,-0.991905],"b":[41.63828,-0.991664],"geo":{"autonomousCommunity":"Aragón","municipality":"Zaragoza","province":"Zaragoza"}}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31223991"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31223994"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31223998"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31223999"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224008"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224151"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224192"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224222"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224284"}
+{"t":"2026-12-23T03:43:34Z","ev":"close","id":"31224301"}
