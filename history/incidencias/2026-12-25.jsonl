@@ -1337,3 +1337,34 @@
 {"t":"2026-12-25T04:59:33Z","ev":"close","id":"31308843"}
 {"t":"2026-12-25T04:59:33Z","ev":"close","id":"31308846"}
 {"t":"2026-12-25T04:59:33Z","ev":"close","id":"31308849"}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308886","sit":"26821984","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2026-12-25T05:58:16.000+01:00","start":"2026-12-25T05:58:16.000+01:00","road":"A-7","dir":"positive","lanes":"rightLane","pk":[596.6],"a":[37.868305,-1.384162],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Alhama de Murcia","province":"Murcia"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308888","sit":"26821986","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T05:58:36.000+01:00","start":"2026-12-25T05:58:36.000+01:00","road":"GC-110","dir":"positive","pk":[7.5],"a":[28.094398,-15.42405],"geo":{"autonomousCommunity":"Canarias","municipality":"Las Palmas de Gran Canaria","province":"Las Palmas"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308892","sit":"26821990","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:01:29.000+01:00","start":"2026-12-25T06:01:29.000+01:00","road":"N-340a","dir":"negative","pk":[591.213],"a":[37.66359,-1.70474],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Lorca","province":"Murcia"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308895","sit":"26821993","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:02:31.000+01:00","start":"2026-12-25T06:02:31.000+01:00","road":"CV-30","dir":"positive","pk":[0.865],"a":[39.49011,-0.43224],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Paterna","province":"València/Valencia"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308896","sit":"26821994","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:02:58.000+01:00","start":"2026-12-25T06:02:58.000+01:00","road":"N-340a","dir":"positive","pk":[591.214],"a":[37.66349,-1.7046],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Lorca","province":"Murcia"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308897","sit":"26821995","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:04:47.000+01:00","start":"2026-12-25T06:04:47.000+01:00","road":"AC-543","dir":"positive","pk":[7.419],"a":[42.85997,-8.650952],"geo":{"autonomousCommunity":"Galicia","municipality":"Ames","province":"A Coruña"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308898","sit":"26821996","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:05:33.000+01:00","start":"2026-12-25T06:05:33.000+01:00","road":"A-3","dir":"negative","pk":[17.106],"a":[40.34079,-3.53845],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Rivas-Vaciamadrid","province":"Madrid"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308899","sit":"26821997","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:05:47.000+01:00","start":"2026-12-25T06:05:47.000+01:00","road":"M-502","dir":"negative","pk":[0.244],"a":[40.39562,-3.77347],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308903","sit":"26822001","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:06:40.000+01:00","start":"2026-12-25T06:06:40.000+01:00","road":"C-17","dir":"negative","pk":[17.432],"a":[41.583164,2.255039],"geo":{"autonomousCommunity":"Cataluña","municipality":"Lliçà de Vall","province":"Barcelona"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308904","sit":"26822002","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:08:00.000+01:00","start":"2026-12-25T06:08:00.000+01:00","road":"N-340a","dir":"negative","pk":[614.323],"a":[37.74813,-1.51681],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Totana","province":"Murcia"}}
+{"t":"2026-12-25T05:09:26Z","ev":"open","id":"31308906","sit":"26822004","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2026-12-25T06:09:09.000+01:00","start":"2026-12-25T06:09:09.000+01:00","road":"M-607","dir":"positive","pk":[38.005],"a":[40.6864,-3.81322],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Colmenar Viejo","province":"Madrid"}}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"30573942"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308640"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308648"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308652"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308722"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308786"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308822"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308834"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308853"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308865"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308867"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308870"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308874"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308876"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308877"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308878"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308880"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308882"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308883"}
+{"t":"2026-12-25T05:09:26Z","ev":"close","id":"31308885"}
