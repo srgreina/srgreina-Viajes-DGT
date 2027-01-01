@@ -4589,3 +4589,40 @@
 {"t":"2027-01-01T23:11:09Z","ev":"close","id":"31539788"}
 {"t":"2027-01-01T23:11:09Z","ev":"close","id":"31539789"}
 {"t":"2027-01-01T23:11:09Z","ev":"close","id":"31539790"}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539854","sit":"27049701","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:12:45.000+01:00","start":"2027-01-02T00:12:45.000+01:00","road":"A-312","dir":"negative","pk":[52.82],"a":[38.251804,-3.206073],"geo":{"autonomousCommunity":"Andalucía","municipality":"Santisteban del Puerto","province":"Jaén"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539859","sit":"27049706","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-02T00:13:59.000+01:00","start":"2027-01-02T00:13:59.000+01:00","road":"AP-7","dir":"negative","lanes":"centralReservation","pk":[379.1],"a":[40.324467,0.254935],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Alcalà de Xivert","province":"Castelló/Castellón"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539864","sit":"27049711","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:15:32.000+01:00","start":"2027-01-02T00:15:31.000+01:00","road":"N-340a","dir":"positive","pk":[617.428],"a":[37.77028,-1.49458],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Totana","province":"Murcia"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539868","sit":"27049715","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:15:50.000+01:00","start":"2027-01-02T00:15:50.000+01:00","road":"N-432","dir":"negative","pk":[426.55],"a":[37.222942,-3.708671],"geo":{"autonomousCommunity":"Andalucía","municipality":"Pinos Puente","province":"Granada"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539869","sit":"27049716","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:16:25.000+01:00","start":"2027-01-02T00:16:25.000+01:00","road":"CM-42","dir":"positive","pk":[110.996],"a":[39.235256,-3.093859],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Campo de Criptana","province":"Ciudad Real"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539870","sit":"27049717","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:16:32.000+01:00","start":"2027-01-02T00:16:32.000+01:00","road":"GC-1 AM","dir":"negative","pk":[8.952],"a":[28.145205,-15.429441],"geo":{"autonomousCommunity":"Canarias","municipality":"Las Palmas de Gran Canaria","province":"Las Palmas"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539871","sit":"27049718","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:16:58.000+01:00","start":"2027-01-02T00:16:58.000+01:00","road":"A-325R1","dir":"negative","pk":[1.427],"a":[37.307487,-3.132056],"geo":{"autonomousCommunity":"Andalucía","municipality":"Guadix","province":"Granada"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539875","sit":"27049722","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:17:35.000+01:00","start":"2027-01-02T00:17:35.000+01:00","road":"A-1","dir":"positive","pk":[217.932],"a":[42.162247,-3.700983],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Valdorros","province":"Burgos"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539877","sit":"27049724","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:18:20.000+01:00","start":"2027-01-02T00:18:20.000+01:00","road":"AP-4","dir":"negative","pk":[61.861],"a":[36.84123,-6.009118],"geo":{"autonomousCommunity":"Andalucía","municipality":"Jerez de la Frontera","province":"Cádiz"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539879","sit":"27049726","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:19:08.000+01:00","start":"2027-01-02T00:19:08.000+01:00","road":"AP-9","dir":"negative","pk":[118.542],"a":[42.525253,-8.66902],"geo":{"autonomousCommunity":"Galicia","municipality":"Barro","province":"Pontevedra"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539880","sit":"27049727","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:19:26.000+01:00","start":"2027-01-02T00:19:26.000+01:00","road":"A-55","dir":"positive","pk":[0.55],"a":[42.22633,-8.715301],"geo":{"autonomousCommunity":"Galicia","municipality":"Vigo","province":"Pontevedra"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539881","sit":"27049728","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-02T00:19:46.000+01:00","start":"2027-01-02T00:19:46.000+01:00","road":"MU-32","dir":"positive","lanes":"_extended","pk":[11.0],"a":[38.09588,-1.22821],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Molina de Segura","province":"Murcia"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539882","sit":"27049729","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2027-01-02T00:19:46.000+01:00","start":"2027-01-02T00:19:46.000+01:00","road":"A-4","dir":"positive","lanes":"rightLane","pk":[504.4],"a":[37.482483,-5.618958],"geo":{"autonomousCommunity":"Andalucía","municipality":"Carmona","province":"Sevilla"}}
+{"t":"2027-01-01T23:21:40Z","ev":"open","id":"31539885","sit":"27049732","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T00:20:16.000+01:00","start":"2027-01-02T00:20:16.000+01:00","road":"TO-3100","dir":"positive","pk":[5.713],"a":[39.80798,-4.02533],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Cobisa","province":"Toledo"}}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31535176"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539410"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539417"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539421"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539424"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539461"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539628"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539657"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539662"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539716"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539740"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539767"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539787"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539820"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539829"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539830"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539831"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539832"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539834"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539835"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539838"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539840"}
+{"t":"2027-01-01T23:21:40Z","ev":"close","id":"31539841"}
