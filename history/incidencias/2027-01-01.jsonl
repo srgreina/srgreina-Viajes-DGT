@@ -3924,3 +3924,62 @@
 {"t":"2027-01-01T20:39:25Z","ev":"close","id":"31538830"}
 {"t":"2027-01-01T20:39:25Z","ev":"close","id":"31538835"}
 {"t":"2027-01-01T20:39:25Z","ev":"close","id":"31538836"}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538951","sit":"27048803","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:40:06.000+01:00","start":"2027-01-01T21:40:06.000+01:00","road":"AV-915","dir":"negative","pk":[5.353],"a":[40.254475,-4.588779],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Sotillo de la Adrada","province":"Ávila"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538960","sit":"27048812","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:41:23.000+01:00","start":"2027-01-01T21:41:23.000+01:00","road":"CL-501","dir":"negative","pk":[50.861],"a":[40.204166,-4.939061],"geo":{"autonomousCommunity":"Castilla y León","municipality":"Lanzahíta","province":"Ávila"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538963","sit":"27048815","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:41:55.000+01:00","start":"2027-01-01T21:41:55.000+01:00","road":"A-66","dir":"negative","pk":[787.151],"a":[37.590168,-6.123305],"geo":{"autonomousCommunity":"Andalucía","municipality":"Guillena","province":"Sevilla"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538973","sit":"27048825","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:42:25.000+01:00","start":"2027-01-01T21:42:25.000+01:00","road":"A-54","dir":"positive","pk":[10.96],"a":[42.94159,-7.615946],"geo":{"autonomousCommunity":"Galicia","municipality":"Lugo","province":"Lugo"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538974","sit":"27048826","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:42:39.000+01:00","start":"2027-01-01T21:42:39.000+01:00","road":"EX-101","dir":"positive","pk":[1.879],"a":[38.438236,-6.374968],"geo":{"autonomousCommunity":"Extremadura","municipality":"Los Santos de Maimona","province":"Badajoz"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538977","sit":"27048829","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:43:27.000+01:00","start":"2027-01-01T21:43:27.000+01:00","road":"A-7","dir":"negative","pk":[887.664],"a":[36.732414,-3.477648],"geo":{"autonomousCommunity":"Andalucía","municipality":"Motril","province":"Granada"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538980","sit":"27048832","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:44:09.000+01:00","start":"2027-01-01T21:44:09.000+01:00","road":"LR-113","dir":"negative","pk":[65.529],"a":[42.42459,-2.721038],"geo":{"autonomousCommunity":"Rioja, La","municipality":"Nájera","province":"La Rioja"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538983","sit":"27048835","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:44:46.000+01:00","start":"2027-01-01T21:44:46.000+01:00","road":"N-550","dir":"positive","pk":[6.272],"a":[43.306786,-8.382725],"geo":{"autonomousCommunity":"Galicia","municipality":"Culleredo","province":"A Coruña"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538985","sit":"27048837","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:44:54.000+01:00","start":"2027-01-01T21:44:54.000+01:00","road":"N-340","dir":"negative","pk":[697.282],"a":[38.168346,-0.889067],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Albatera","province":"Alacant/Alicante"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538986","sit":"27048838","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:44:59.000+01:00","start":"2027-01-01T21:44:59.000+01:00","road":"CM-5100","dir":"negative","pk":[10.26],"a":[40.047165,-4.807752],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Cervera de los Montes","province":"Toledo"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538987","sit":"27048839","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:44:59.000+01:00","start":"2027-01-01T21:44:59.000+01:00","road":"CM-110","dir":"positive","pk":[18.528],"a":[41.06707,-2.646317],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Sigüenza","province":"Guadalajara"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538991","sit":"27048843","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:45:31.000+01:00","start":"2027-01-01T21:45:31.000+01:00","road":"A-3","dir":"positive","pk":[23.207],"a":[40.30513,-3.4882],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Arganda del Rey","province":"Madrid"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31538996","sit":"27048848","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:45:51.000+01:00","start":"2027-01-01T21:45:51.000+01:00","road":"V-31","dir":"negative","pk":[8.697],"a":[39.40366,-0.38501],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Massanassa","province":"València/Valencia"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539000","sit":"27048852","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:46:27.000+01:00","start":"2027-01-01T21:46:27.000+01:00","road":"C-12","dir":"positive","pk":[162.074],"a":[41.75249,0.767654],"geo":{"autonomousCommunity":"Cataluña","municipality":"Balaguer","province":"Lleida"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539001","sit":"27048853","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:46:29.000+01:00","start":"2027-01-01T21:46:29.000+01:00","road":"AG-53","dir":"negative","pk":[72.511],"a":[42.45888,-8.023363],"geo":{"autonomousCommunity":"Galicia","municipality":"San Cristovo de Cea","province":"Ourense"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539003","sit":"27048855","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:46:56.000+01:00","start":"2027-01-01T21:46:56.000+01:00","road":"CV-50","dir":"negative","pk":[32.221],"a":[39.21331,-0.5135],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Carlet","province":"València/Valencia"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539004","sit":"27048856","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:46:57.000+01:00","start":"2027-01-01T21:46:57.000+01:00","road":"A-136","dir":"positive","pk":[5.044],"a":[42.67094,-0.32237],"geo":{"autonomousCommunity":"Aragón","municipality":"Biescas","province":"Huesca"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539005","sit":"27048857","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:47:03.000+01:00","start":"2027-01-01T21:47:03.000+01:00","road":"C-14","dir":"positive","pk":[13.573],"a":[41.201996,1.145197],"geo":{"autonomousCommunity":"Cataluña","municipality":"La Selva del Camp","province":"Tarragona"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539006","sit":"27048858","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-01T21:47:08.000+01:00","start":"2027-01-01T21:47:08.000+01:00","road":"A-66","dir":"positive","lanes":"leftLane","pk":[12.5],"a":[43.49312,-5.788476],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Gijón","province":"Asturias"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539010","sit":"27048862","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:47:32.000+01:00","start":"2027-01-01T21:47:32.000+01:00","road":"AC-154","dir":"negative","pk":[0.902],"a":[43.349342,-8.207407],"geo":{"autonomousCommunity":"Galicia","municipality":"Miño","province":"A Coruña"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539012","sit":"27048864","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:48:09.000+01:00","start":"2027-01-01T21:48:09.000+01:00","road":"N-640","dir":"positive","pk":[186.835],"a":[42.69908,-8.318136],"geo":{"autonomousCommunity":"Galicia","municipality":"Silleda","province":"Pontevedra"}}
+{"t":"2027-01-01T20:49:39Z","ev":"open","id":"31539013","sit":"27048865","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-01T21:48:14.000+01:00","start":"2027-01-01T21:48:14.000+01:00","road":"A-382","dir":"negative","pk":[13.563],"a":[36.71588,-5.933152],"geo":{"autonomousCommunity":"Andalucía","municipality":"Arcos de la Frontera","province":"Cádiz"}}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537641"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537933"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537944"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537947"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537986"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31537990"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538003"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538004"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538007"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538020"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538031"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538454"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538522"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538531"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538615"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538641"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538828"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538832"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538863"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538864"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538872"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538876"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538899"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538921"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538922"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538923"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538924"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538925"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538926"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538928"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538933"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538934"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538935"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538937"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538938"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538941"}
+{"t":"2027-01-01T20:49:39Z","ev":"close","id":"31538946"}
