@@ -325,3 +325,7 @@
 {"t":"2027-01-02T04:11:36Z","ev":"open","id":"31540419","sit":"27050263","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T05:10:06.000+01:00","start":"2027-01-02T05:10:06.000+01:00","road":"AP-7","dir":"negative","pk":[8.041],"a":[42.39545,2.878444],"geo":{"autonomousCommunity":"Cataluña","municipality":"Agullana","province":"Girona"}}
 {"t":"2027-01-02T04:11:36Z","ev":"close","id":"31540403"}
 {"t":"2027-01-02T04:11:36Z","ev":"close","id":"31540407"}
+{"t":"2027-01-02T04:22:00Z","ev":"open","id":"31540423","sit":"27050267","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T05:14:29.000+01:00","start":"2027-01-02T05:14:29.000+01:00","road":"CV-32","dir":"positive","pk":[1.492],"a":[39.55476,-0.309896],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Massalfassar","province":"València/Valencia"}}
+{"t":"2027-01-02T04:22:00Z","ev":"open","id":"31540429","sit":"27050273","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T05:20:09.000+01:00","start":"2027-01-02T05:20:09.000+01:00","road":"A-4200","dir":"negative","pk":[1.135],"a":[37.51405,-2.760258],"geo":{"autonomousCommunity":"Andalucía","municipality":"Baza","province":"Granada"}}
+{"t":"2027-01-02T04:22:00Z","ev":"close","id":"31540363"}
+{"t":"2027-01-02T04:22:00Z","ev":"close","id":"31540417"}
