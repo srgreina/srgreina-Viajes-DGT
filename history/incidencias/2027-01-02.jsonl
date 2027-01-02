@@ -203,3 +203,15 @@
 {"t":"2027-01-02T02:10:14Z","ev":"close","id":"31540085"}
 {"t":"2027-01-02T02:10:14Z","ev":"close","id":"31540235"}
 {"t":"2027-01-02T02:10:14Z","ev":"close","id":"31540250"}
+{"t":"2027-01-02T02:20:43Z","ev":"change","id":"31530595","sit":"27040890","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["obstruction","objectOnTheRoad","laneClosures"],"status":"active","created":"2026-12-31T20:38:26.000+01:00","start":"2027-01-02T03:16:36.000+01:00","road":"A-33","dir":"negative","lanes":"rightLane","pk":[0.48],"a":[38.18667,-1.3244],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Blanca","province":"Murcia"}}
+{"t":"2027-01-02T02:20:43Z","ev":"open","id":"31540279","sit":"27050124","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T03:18:44.000+01:00","start":"2027-01-02T03:18:44.000+01:00","road":"CV-10","dir":"positive","pk":[24.57],"a":[40.05038,-0.052873],"geo":{"autonomousCommunity":"Comunitat Valenciana","municipality":"Borriol","province":"Castelló/Castellón"}}
+{"t":"2027-01-02T02:20:43Z","ev":"open","id":"31540280","sit":"27050048","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-02T03:19:23.000+01:00","start":"2027-01-02T03:18:55.000+01:00","road":"A-33","dir":"positive","lanes":"rightLane","pk":[3.182],"a":[38.21071,-1.313995],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Blanca","province":"Murcia"}}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540113"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540152"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540187"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540186"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540262"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540264"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540270"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540271"}
+{"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540274"}
