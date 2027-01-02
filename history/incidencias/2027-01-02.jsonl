@@ -215,3 +215,14 @@
 {"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540270"}
 {"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540271"}
 {"t":"2027-01-02T02:20:43Z","ev":"close","id":"31540274"}
+{"t":"2027-01-02T02:31:21Z","ev":"open","id":"31540286","sit":"27050130","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T03:25:31.000+01:00","start":"2027-01-02T03:25:31.000+01:00","road":"M-40","dir":"positive","pk":[5.229],"a":[40.47083,-3.630478],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Madrid","province":"Madrid"}}
+{"t":"2027-01-02T02:31:21Z","ev":"open","id":"31540287","sit":"27050131","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["obstruction","objectOnTheRoad","roadClosed"],"status":"active","created":"2027-01-02T03:26:39.000+01:00","start":"2027-01-02T03:26:39.000+01:00","road":"N-630","dir":"both","lanes":"allLanesCompleteCarriageway","pk":[46.37],"a":[43.26984,-5.802583],"geo":{"autonomousCommunity":"Asturias, Principado de","municipality":"Mieres","province":"Asturias"}}
+{"t":"2027-01-02T02:31:21Z","ev":"open","id":"31540290","sit":"27050134","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T03:28:53.000+01:00","start":"2027-01-02T03:28:53.000+01:00","road":"M-506","dir":"negative","pk":[20.801],"a":[40.272526,-3.7521],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Fuenlabrada","province":"Madrid"}}
+{"t":"2027-01-02T02:31:21Z","ev":"open","id":"31540291","sit":"27050135","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T03:28:55.000+01:00","start":"2027-01-02T03:28:55.000+01:00","road":"CM-4010","dir":"positive","pk":[5.849],"a":[40.11422,-3.77653],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Yeles","province":"Toledo"}}
+{"t":"2027-01-02T02:31:21Z","ev":"open","id":"31540293","sit":"27050137","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T03:30:06.000+01:00","start":"2027-01-02T03:30:06.000+01:00","road":"A-392","dir":"positive","pk":[3.647],"a":[37.30928,-5.884812],"geo":{"autonomousCommunity":"Andalucía","municipality":"Alcalá de Guadaíra","province":"Sevilla"}}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540107"}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540111"}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540149"}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540184"}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540218"}
+{"t":"2027-01-02T02:31:21Z","ev":"close","id":"31540279"}
