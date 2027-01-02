@@ -408,3 +408,12 @@
 {"t":"2027-01-02T05:43:38Z","ev":"close","id":"31540504"}
 {"t":"2027-01-02T05:43:38Z","ev":"close","id":"31540518"}
 {"t":"2027-01-02T05:43:38Z","ev":"close","id":"31540527"}
+{"t":"2027-01-02T05:54:29Z","ev":"open","id":"31540557","sit":"27050372","ver":"2","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-02T06:43:30.000+01:00","start":"2027-01-02T06:43:12.000+01:00","road":"A-31","dir":"negative","lanes":"_extended","pk":[55.346],"a":[39.119614,-2.005073],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"La Gineta","province":"Albacete"}}
+{"t":"2027-01-02T05:54:29Z","ev":"open","id":"31540563","sit":"27050406","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T06:48:58.000+01:00","start":"2027-01-02T06:48:57.000+01:00","road":"CM-9101","dir":"negative","pk":[0.251],"a":[40.628,-3.1969],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"Guadalajara","province":"Guadalajara"}}
+{"t":"2027-01-02T05:54:29Z","ev":"open","id":"31540566","sit":"27050409","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T06:52:25.000+01:00","start":"2027-01-02T06:52:25.000+01:00","road":"A-6","dir":"positive","pk":[31.271],"a":[40.58172,-3.94826],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Torrelodones","province":"Madrid"}}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540413"}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540419"}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540423"}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540479"}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540490"}
+{"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540554"}
