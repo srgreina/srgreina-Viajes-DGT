@@ -441,3 +441,18 @@
 {"t":"2027-01-02T06:14:52Z","ev":"close","id":"31540542"}
 {"t":"2027-01-02T06:14:52Z","ev":"close","id":"31540544"}
 {"t":"2027-01-02T06:14:52Z","ev":"close","id":"31540563"}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540610","sit":"27050453","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:16:31.000+01:00","start":"2027-01-02T07:16:31.000+01:00","road":"RM-B3","dir":"negative","pk":[1.642],"a":[37.9922,-1.185785],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Murcia","province":"Murcia"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540612","sit":"27050455","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:17:19.000+01:00","start":"2027-01-02T07:17:19.000+01:00","road":"GC-65","dir":"positive","pk":[10.241],"a":[27.889368,-15.526],"geo":{"autonomousCommunity":"Canarias","municipality":"Santa Lucía de Tirajana","province":"Las Palmas"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540614","sit":"27050457","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","narrowLanes"],"status":"active","created":"2027-01-02T07:18:53.000+01:00","start":"2027-01-02T07:18:53.000+01:00","road":"A-92M","dir":"positive","lanes":"rightLane","pk":[11.0],"a":[37.056408,-4.355537],"geo":{"autonomousCommunity":"Andalucía","municipality":"Villanueva del Trabuco","province":"Málaga"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540620","sit":"27050463","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:20:41.000+01:00","start":"2027-01-02T07:20:41.000+01:00","road":"GC-2","dir":"positive","pk":[26.431],"a":[28.126625,-15.662313],"geo":{"autonomousCommunity":"Canarias","municipality":"Gáldar","province":"Las Palmas"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540622","sit":"27050465","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:21:56.000+01:00","start":"2027-01-02T07:21:56.000+01:00","road":"A-22","dir":"negative","pk":[45.774],"a":[41.936703,0.204481],"geo":{"autonomousCommunity":"Aragón","municipality":"Monzón","province":"Huesca"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540623","sit":"27050466","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:22:05.000+01:00","start":"2027-01-02T07:22:05.000+01:00","road":"A-2","dir":"negative","pk":[36.227],"a":[40.51719,-3.31171],"geo":{"autonomousCommunity":"Madrid, Comunidad de","municipality":"Alcalá de Henares","province":"Madrid"}}
+{"t":"2027-01-02T06:25:15Z","ev":"open","id":"31540626","sit":"27050469","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["vehicleObstruction","vehicleStuck","laneClosures"],"status":"active","created":"2027-01-02T07:23:22.000+01:00","start":"2027-01-02T07:23:22.000+01:00","road":"A-92","dir":"negative","lanes":"rightLane","pk":[170.0],"a":[37.12704,-4.365039],"geo":{"autonomousCommunity":"Andalucía","municipality":"Archidona","province":"Málaga"}}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540557"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540528"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540583"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540592"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540593"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540598"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540601"}
+{"t":"2027-01-02T06:25:15Z","ev":"close","id":"31540605"}
