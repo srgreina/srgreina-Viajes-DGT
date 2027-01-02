@@ -417,3 +417,9 @@
 {"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540479"}
 {"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540490"}
 {"t":"2027-01-02T05:54:29Z","ev":"close","id":"31540554"}
+{"t":"2027-01-02T06:04:30Z","ev":"open","id":"31540571","sit":"27050414","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T06:58:14.000+01:00","start":"2027-01-02T06:58:14.000+01:00","road":"A-31","dir":"negative","pk":[55.446],"a":[39.11929,-2.004008],"geo":{"autonomousCommunity":"Castilla - La Mancha","municipality":"La Gineta","province":"Albacete"}}
+{"t":"2027-01-02T06:04:30Z","ev":"open","id":"31540578","sit":"27050421","ver":"1","kind":"GenericSituationRecord","types":["vehicleObstruction","vehicleStuck"],"status":"active","created":"2027-01-02T07:01:23.000+01:00","start":"2027-01-02T07:01:23.000+01:00","road":"RM-F30","dir":"positive","pk":[2.682],"a":[37.737827,-0.915222],"geo":{"autonomousCommunity":"Murcia, Región de","municipality":"Torre-Pacheco","province":"Murcia"}}
+{"t":"2027-01-02T06:04:30Z","ev":"open","id":"31540580","sit":"27050423","ver":"1","kind":"RoadOrCarriagewayOrLaneManagement","types":["roadOrCarriagewayOrLaneManagement","other","doNotUseSpecifiedLanesOrCarriageways"],"status":"active","created":"2027-01-02T07:03:50.000+01:00","start":"2027-01-02T07:04:47.000+01:00","road":"A-395","dir":"both","lanes":"allLanesCompleteCarriageway","veh":"_extended","pk":[36.7,39.0],"a":[37.1018,-3.396252],"b":[37.09192,-3.384979],"geo":{"autonomousCommunity":"Andalucía","municipality":"Monachil","province":"Granada"}}
+{"t":"2027-01-02T06:04:30Z","ev":"close","id":"31540463"}
+{"t":"2027-01-02T06:04:30Z","ev":"close","id":"31540524"}
+{"t":"2027-01-02T06:04:30Z","ev":"close","id":"31540566"}
